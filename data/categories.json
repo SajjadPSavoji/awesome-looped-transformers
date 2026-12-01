@@ -1,0 +1,76 @@
+[
+  {
+    "id": "architectures",
+    "title": "Architectures",
+    "emoji": "🔁",
+    "blurb": "Loop mechanisms and routing.",
+    "children": [
+      {
+        "id": "mol",
+        "title": "Mixture-of-loops and routing"
+      },
+      {
+        "id": "dynamic-depth",
+        "title": "Dynamic depth and halting"
+      }
+    ]
+  },
+  {
+    "id": "modalities",
+    "title": "Beyond Language",
+    "emoji": "🖼️",
+    "blurb": "Looping in vision, diffusion and embodied models.",
+    "children": [
+      {
+        "id": "diffusion",
+        "title": "Looped diffusion transformers"
+      },
+      {
+        "id": "vision-geometry",
+        "title": "Vision and geometry"
+      },
+      {
+        "id": "world-models",
+        "title": "World models"
+      }
+    ]
+  },
+  {
+    "id": "theory",
+    "title": "Theory & Reasoning",
+    "emoji": "📐",
+    "blurb": "Expressivity and algorithmic reasoning.",
+    "children": [
+      {
+        "id": "expressivity",
+        "title": "Expressivity results"
+      },
+      {
+        "id": "reasoning",
+        "title": "Latent reasoning"
+      }
+    ]
+  },
+  {
+    "id": "systems",
+    "title": "Efficiency & Training",
+    "emoji": "⚙️",
+    "blurb": "Making loops practical.",
+    "children": [
+      {
+        "id": "training",
+        "title": "Training stability"
+      },
+      {
+        "id": "inference",
+        "title": "Inference efficiency"
+      }
+    ]
+  },
+  {
+    "id": "foundations",
+    "title": "Foundations and Related Fields",
+    "emoji": "📚",
+    "blurb": "Earlier work the field builds on."
+  }
+]

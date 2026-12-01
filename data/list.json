@@ -1,0 +1,31 @@
+{
+  "title": "Awesome Looped Transformers",
+  "short": "",
+  "tagline": "Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.",
+  "owner": "SajjadPSavoji",
+  "canon": "awesome-looped-transformers",
+  "mirror": "",
+  "intro": "Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters. Recent work adds mixture-of-loops, dynamic loop counts and applications beyond language. This list tracks the papers, code, benchmarks and critiques that follow. It is rebuilt from [`data/entries.json`](data/entries.json).",
+  "scope": "Entries need to be about looped transformers or direct groundwork for it.",
+  "updated": "daily",
+  "year": 2026,
+  "author": "Pakdamansavoji, Sajjad",
+  "related": [
+    [
+      "ngocdaobao/Awesome-Looped-Transformers",
+      "https://github.com/ngocdaobao/Awesome-Looped-Transformers",
+      "121 stars"
+    ],
+    [
+      "HJSang/awesome-looped-transformers",
+      "https://github.com/HJSang/awesome-looped-transformers",
+      "12 stars"
+    ],
+    [
+      "shreshthsaini/awesome-looped-transformers",
+      "https://github.com/shreshthsaini/awesome-looped-transformers",
+      "2 stars"
+    ]
+  ],
+  "survey": null
+}
