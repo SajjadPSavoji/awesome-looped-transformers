@@ -1479,5 +1479,65 @@
     "repo": "123123213weqw/gated-loops",
     "summary": "Small-scale study of looped transformers with learned depth gates. On pointer chasing, a looped 4-layer stack solves h hops when loops ≥ h, matching unlooped stacks with more parameters. Fine-tuning pretrained LMs with a looped middle block at matched FLOPs is 0.036 ± 0.002 nats worse on SmolLM2-1.7B.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "mixture-of-looped-modalities",
+    "title": "Mixture of Looped Modalities",
+    "authors": "Pedro M. P. Curvo, Mohammad Mahdi Derakhshani, Gertjan J. Burghouts, Jan-Willem van de Meent, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "diffusion",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41582"
+    },
+    "summary": "MoLo reuses each modality's core weights on its own depth grid, with joint attention across modalities. One 188M-parameter model is trained for text-to-image and image-to-text generation with continuous flows. On five prompt-following benchmarks its average is higher than 13 of 15 published text-to-image generators, using under 3% of the parameters of the four above 6B.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "iggloop",
+    "title": "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction",
+    "authors": "Guanfeng Tang, Renkai Luo, Cheng Dai, Siming Li, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "vision-geometry",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41178"
+    },
+    "summary": "Feed-forward 4D driving scene reconstruction that unifies instance segmentation, tracking, Gaussian reconstruction and motion estimation. A shared-weight Looped Transformer iteratively refines multi-frame geometric features for camera pose and depth. On Waymo it reports a 2.57% PSNR gain over the state-of-the-art pose-free baseline, with 6.4% of its parameters and a 3.45x speedup.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "what-survives-a-loop",
+    "title": "What Survives a Loop? A Shared Decision Model for Encoders and Decoders",
+    "authors": "Yixin Peng, Stefan Decker",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "mol",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40948"
+    },
+    "summary": "Looped Attention Residuals lets each sublayer weight earlier outputs from the current pass and read a tokenwise sum from each completed pass. Eight variants are pretrained on 3B FineWeb-Edu tokens and tested on CommonsenseQA. With four passes and direct fine-tuning, depth reads raise held-out accuracy by 10.23 points for the encoder and 0.96 for the decoder.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "loopahead-2",
+    "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+    "authors": "Ziyang Ma, Zihong Zhang, Tinghao Dong, Zuchao Li, et al.",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40037"
+    },
+    "summary": "LoopAhead is a training-free decoding framework for looped transformers. It uses early bonus logits to sustain longer drafts, and advances them through the pipeline as blocks with shallow tree verification. Across six models and five benchmarks it reports average speedups of 3.75-7.97x over SGLang autoregressive decoding under greedy generation.",
+    "added": "2026-12-01"
   }
 ]
