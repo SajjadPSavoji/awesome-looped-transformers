@@ -32,6 +32,10 @@
       {
         "id": "world-models",
         "title": "World models"
+      },
+      {
+        "id": "robotics",
+        "title": "Robotics and policies"
       }
     ]
   },

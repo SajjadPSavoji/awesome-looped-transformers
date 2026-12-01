@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-85-blue)
+![Entries](https://img.shields.io/badge/entries-94-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,35 +16,36 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-11-30** · [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694) (Inference efficiency)
+- **2026-11-30** · [MoTA: Moment-Tilted Attention for Looped Transformers](https://arxiv.org/abs/2611.39477) (Mixture-of-loops and routing)
+- **2026-11-30** · [VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies](https://arxiv.org/abs/2611.39287) (Robotics and policies)
+- **2026-11-30** · [Gated Loops](https://github.com/123123213weqw/gated-loops) (Dynamic depth and halting)
 - **2026-11-30** · [Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting](https://arxiv.org/abs/2611.38273) (Inference efficiency)
 - **2026-11-30** · [Rectifying Latent Dynamics inside Looped Transformers](https://arxiv.org/abs/2611.37814) (Training stability)
+- **2026-11-30** · [Looped reasoning: where the hidden step lives](https://github.com/Lohitha0607/looped-reasoning) (Latent reasoning)
 - **2026-11-30** · [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567) (Training stability)
 - **2026-11-30** · [Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling](https://arxiv.org/abs/2611.36219) (World models)
 - **2026-11-30** · [Looped Transformers: When Does Recurrence Pay Off?](https://arxiv.org/abs/2611.35712) (Foundations and Related Fields)
 - **2026-11-30** · [lobehub/awesome-loop-transformer](https://github.com/lobehub/awesome-loop-transformer) (Foundations and Related Fields)
 - **2026-11-30** · [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) (Mixture-of-loops and routing)
-- **2026-11-30** · [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](https://arxiv.org/abs/2611.34276) (Training stability)
-- **2026-11-30** · [Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth](https://arxiv.org/abs/2611.31977) (Looped diffusion transformers)
-- **2026-11-30** · [LoopFit: Retrofitting Pretrained Diffusion Transformers with Recurrent Refinement](https://arxiv.org/abs/2611.32175) (Looped diffusion transformers)
-- **2026-11-30** · [SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers](https://arxiv.org/abs/2611.31481) (Dynamic depth and halting)
-- **2026-11-30** · [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://arxiv.org/abs/2611.31094) (Training stability)
 
 ## Contents
 
-- [🔁 Architectures](#-architectures) (9)
-  - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (2)
-  - [Dynamic depth and halting](#dynamic-depth-and-halting) (7)
-- [🖼️ Beyond Language](#-beyond-language) (15)
+- [🔁 Architectures](#-architectures) (11)
+  - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (3)
+  - [Dynamic depth and halting](#dynamic-depth-and-halting) (8)
+- [🖼️ Beyond Language](#-beyond-language) (16)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (3)
   - [Vision and geometry](#vision-and-geometry) (11)
   - [World models](#world-models) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (15)
+  - [Robotics and policies](#robotics-and-policies) (1)
+- [📐 Theory & Reasoning](#-theory--reasoning) (17)
   - [Expressivity results](#expressivity-results) (5)
-  - [Latent reasoning](#latent-reasoning) (10)
-- [⚙️ Efficiency & Training](#-efficiency--training) (41)
+  - [Latent reasoning](#latent-reasoning) (12)
+- [⚙️ Efficiency & Training](#-efficiency--training) (44)
   - [Training stability](#training-stability) (20)
-  - [Inference efficiency](#inference-efficiency) (21)
-- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
+  - [Inference efficiency](#inference-efficiency) (24)
+- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -58,7 +59,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="mixture-of-loops-and-routing"></a>
 
 <details>
-<summary><b>Mixture-of-loops and routing (2)</b></summary>
+<summary><b>Mixture-of-loops and routing (3)</b></summary>
+
+- **[MoTA: Moment-Tilted Attention for Looped Transformers](https://arxiv.org/abs/2611.39477)**  
+  Long Qian, Bingke Zhu, Yu Li, Xiaomian Kang, et al. · *Preprint* · 2026-11-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.39477)]  
+  Introduces Moment-Tilted Attention, where the attention weights both retrieve content and write a compact target for the next loop. Soft moment matching sets a closed-form step size, with a descent guarantee for the dual objective. Reports consistent pretraining gains over standard looped Transformers across four model sizes.
 
 - **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)**  
   Lianghui Zhu, Shijie Wang, Xinggang Wang, Jinze Bai, et al. · *Preprint* · 2026-11-25 · `💻 code / results`  
@@ -75,7 +81,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="dynamic-depth-and-halting"></a>
 
 <details>
-<summary><b>Dynamic depth and halting (7)</b></summary>
+<summary><b>Dynamic depth and halting (8)</b></summary>
+
+- **[Gated Loops](https://github.com/123123213weqw/gated-loops)**  
+  123123213weqw · *GitHub* · 2026-11-29 · `💻 code / results`  
+  [[Code](https://github.com/123123213weqw/gated-loops)] ![GitHub stars](https://img.shields.io/github/stars/123123213weqw/gated-loops?style=social)  
+  Small-scale study of looped transformers with learned depth gates. On pointer chasing, a looped 4-layer stack solves h hops when loops ≥ h, matching unlooped stacks with more parameters. Fine-tuning pretrained LMs with a looped middle block at matched FLOPs is 0.036 ± 0.002 nats worse on SmolLM2-1.7B.
 
 - **[SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers](https://arxiv.org/abs/2611.31481)**  
   Tianyi Zhao, Ke Wan, Chen Chen · *Preprint* · 2026-11-23 · `📝 preprint`  
@@ -214,6 +225,18 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 </details>
 
+<a id="robotics-and-policies"></a>
+
+<details>
+<summary><b>Robotics and policies (1)</b></summary>
+
+- **[VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies](https://arxiv.org/abs/2611.39287)**  
+  A Adith · *Preprint* · 2026-11-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.39287)]  
+  Flow-matching manipulation policy whose observation encoder is a looped Transformer built on MoLT, trained with an action loss after every loop. On 1,116 teleoperated demonstrations it reaches 3.24° arm error on 56 held-out episodes, on par with ACT (3.22°). A parameter-matched non-looped ablation overfits.
+
+</details>
+
 ## 📐 Theory & Reasoning
 
 *Expressivity and algorithmic reasoning.*
@@ -253,7 +276,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (10)</b></summary>
+<summary><b>Latent reasoning (12)</b></summary>
+
+- **[Looped reasoning: where the hidden step lives](https://github.com/Lohitha0607/looped-reasoning)**  
+  Lohitha0607 · *GitHub* · 2026-11-27 · `💻 code / results`  
+  [[Code](https://github.com/Lohitha0607/looped-reasoning)] ![GitHub stars](https://img.shields.io/github/stars/Lohitha0607/looped-reasoning?style=social)  
+  Trains a toy looped model from scratch and probes Inkling 2 Mini via NDIF. On two-step puzzles, a linear probe reads the hidden middle step at the start name at layer 12, rising across loop runs from 36% to 41% to 46% (control 7-9%, chance 6%), on 590 puzzles.
+
+- **[looped-latent-language-es](https://github.com/DavidFlorez/looped-latent-language-es)**  
+  DavidFlorez · *GitHub* · 2026-11-23 · `💻 code / results`  
+  [[Code](https://github.com/DavidFlorez/looped-latent-language-es)] ![GitHub stars](https://img.shields.io/github/stars/DavidFlorez/looped-latent-language-es?style=social)  
+  Tests whether a variable-loop transformer decodes via English when translating from Spanish, over 1-5 loop passes. Logit-lens decoding is near 0% English in prelude and core, then 67.1%-67.8% English at coda layer 19 (es→fr), before 96.0%-96.7% final accuracy. A row-norm rescaled lm_head control is included.
 
 - **[When do stored facts become available in looped transformers?](https://arxiv.org/abs/2611.28808)**  
   Fabio Valerio Massoli, Arnau Padrés Masdemont, Jordi Ros Giralt, Arash Behboodi · *Preprint* · 2026-11-21 · `📝 preprint`  
@@ -421,7 +454,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (21)</b></summary>
+<summary><b>Inference efficiency (24)</b></summary>
+
+- **[Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694)**  
+  Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, et al. · *Preprint* · 2026-11-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.39694)]  
+  Proposes Token-Anchored Latent Attention (TALA), which shares a base latent derived from each token's initial representation across all layers and recursions, plus compact stage latents. Versus vanilla looped Transformers in equal-token pretraining, it reports about 12× KV cache compression and 28.4% fewer training FLOPs, with lower validation NLL.
 
 - **[Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting](https://arxiv.org/abs/2611.38273)**  
   Jiajun Fan, Ziwen Wang, Neil He, Changyi Yang, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
@@ -437,6 +475,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   Zhaofeng Sun, Lanxiang Hu, Yu-Yang Qian, Jiaqi Leng, et al. · *Preprint* · 2026-11-17 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.22426)]  
   Cross-trajectory latent injection for Parallel Looped Transformers through lightweight attention residuals. At eight loops it reduces perplexity by 3.4-17.1% relative to vanilla PLTs and by 10.5-37.3% relative to the non-looped baseline, with 0.3% extra decoding time over vanilla PLTs.
+
+- **[Running a 9.4B looped transformer on an 8GB laptop GPU: NF4 + int8 KV + MTP speculative decoding](https://github.com/ZeningXiong/loop_transformer)**  
+  ZeningXiong · *GitHub* · 2026-11-15 · `💻 code / results`  
+  [[Code](https://github.com/ZeningXiong/loop_transformer)] ![GitHub stars](https://img.shields.io/github/stars/ZeningXiong/loop_transformer?style=social)  
+  Inference stack for SenseNova-Loop-9B-Preview on an RTX 4070 Laptop (8 GB), combining NF4 weights, quantized KV, CUDA graphs and MTP self-speculative decoding. Reports 20.2 tok/s at 16K context versus 1.6-1.8 tok/s at the start, 5.4 GB model memory, and KL 0.146 for full NF4.
 
 - **[LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.19649)**  
   Siqi Zhu, Suozhi Huang, Yi Zhao, Jiaxuan You · *Preprint* · 2026-11-14 · `📝 preprint`  
@@ -488,6 +531,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   [[Paper](https://arxiv.org/abs/2610.21594)]  
   Speculative decoding framework with a lightweight lookahead drafter using early-loop states and feedback-guided scheduling of draft branches. Achieves up to 7.82x decoding speedup over autoregressive decoding while preserving the target model's output distribution.
 
+- **[Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers](https://openreview.net/forum?id=kwTFlHbCax)**  
+  Wuhan University · *Preprint* · 2026-10-12 · `💻 code / results`  
+  [[Paper](https://openreview.net/forum?id=kwTFlHbCax)] [[Code](https://github.com/whucs21Mzy/loopahead)] ![GitHub stars](https://img.shields.io/github/stars/whucs21Mzy/loopahead?style=social)  
+  Training-free speculative decoder in SGLang for looped and recurrent transformers. Early-loop predictions extend draft trees, and the full-depth model verifies. Mean decode speedup over native SGLang AR on RTX 3090 is 3.75× on Ouro-1.4B and 4.82× on Ouro-2.6B, up to 7.97× on TinyLlama.
+
 - **[ResidualQuant: KV Cache Quantization for Looped Transformers with 2-Bit Residuals](https://arxiv.org/abs/2610.10381)**  
   Heejun Kim, Junyoung Lee, SangLyul Cho, Dongsu Han, et al. · *Preprint* · 2026-10-07 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.10381)]  
@@ -535,7 +583,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 *Earlier work the field builds on.*
 
 <details>
-<summary><b>5 entries</b></summary>
+<summary><b>6 entries</b></summary>
 
 - **[Looped Transformers: When Does Recurrence Pay Off?](https://arxiv.org/abs/2611.35712)**  
   Minh Le, Truong Giang Doan, Bao-Ngoc Dao, Minh Chu Xuan, et al. · *Preprint* · 2026-11-26 · `📝 preprint`  
@@ -561,6 +609,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   HJSang · *GitHub* · 2026-09-04 · `💻 code / results`  
   [[Code](https://github.com/HJSang/awesome-looped-transformers)] ![GitHub stars](https://img.shields.io/github/stars/HJSang/awesome-looped-transformers?style=social)  
   Awesome list of papers, code, models and blogs on looped, recurrent-depth and weight-tied Transformers, organized into categories such as theory, pretrained looped LMs, adaptive depth and retrofitting, annotated by loop topology and depth control.
+
+- **[Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers)**  
+  Mrkkew · *GitHub* · 2026-09-04 · `💻 code / results`  
+  [[Code](https://github.com/Mrkkew/Awesome-Loop-Transformers)] ![GitHub stars](https://img.shields.io/github/stars/Mrkkew/Awesome-Loop-Transformers?style=social)  
+  Bilingual English/Chinese catalog of 300 papers on looped and recursive Transformers, latent reasoning and test-time compute, with official code links and summaries.
 
 </details>
 

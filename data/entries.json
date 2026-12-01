@@ -1336,5 +1336,148 @@
     "repo": "lobehub/awesome-loop-transformer",
     "summary": "Guide to looped Transformers and related language-model loops with annotated papers, architecture diagrams, model weights and technical reports: 85 looped-transformer papers, 31 on related loops and 52 model entries with downloadable weights.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "tala-token-anchored-latent-attention",
+    "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+    "authors": "Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, et al.",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39694"
+    },
+    "summary": "Proposes Token-Anchored Latent Attention (TALA), which shares a base latent derived from each token's initial representation across all layers and recursions, plus compact stage latents. Versus vanilla looped Transformers in equal-token pretraining, it reports about 12× KV cache compression and 28.4% fewer training FLOPs, with lower validation NLL.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "mota-moment-tilted-attention",
+    "title": "MoTA: Moment-Tilted Attention for Looped Transformers",
+    "authors": "Long Qian, Bingke Zhu, Yu Li, Xiaomian Kang, et al.",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "mol",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39477"
+    },
+    "summary": "Introduces Moment-Tilted Attention, where the attention weights both retrieve content and write a compact target for the next loop. Soft moment matching sets a closed-form step size, with a descent guarantee for the dual objective. Reports consistent pretraining gains over standard looped Transformers across four model sizes.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "veloloop-mixture-of-loops-flow-matching-policy",
+    "title": "VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies",
+    "authors": "A Adith",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "robotics",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39287"
+    },
+    "summary": "Flow-matching manipulation policy whose observation encoder is a looped Transformer built on MoLT, trained with an action loss after every loop. On 1,116 teleoperated demonstrations it reaches 3.24° arm error on 56 held-out episodes, on par with ACT (3.22°). A parameter-matched non-looped ablation overfits.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "awesome-loop-transformers-mrkkew",
+    "title": "Mrkkew/Awesome-Loop-Transformers",
+    "authors": "Mrkkew",
+    "date": "2026-09-04",
+    "venue": "GitHub",
+    "category": "foundations",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Mrkkew/Awesome-Loop-Transformers"
+    },
+    "repo": "Mrkkew/Awesome-Loop-Transformers",
+    "summary": "Bilingual English/Chinese catalog of 300 papers on looped and recursive Transformers, latent reasoning and test-time compute, with official code links and summaries.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "sensenova-loop-9b-8gb-inference",
+    "title": "Running a 9.4B looped transformer on an 8GB laptop GPU: NF4 + int8 KV + MTP speculative decoding",
+    "authors": "ZeningXiong",
+    "date": "2026-11-15",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ZeningXiong/loop_transformer"
+    },
+    "repo": "ZeningXiong/loop_transformer",
+    "summary": "Inference stack for SenseNova-Loop-9B-Preview on an RTX 4070 Laptop (8 GB), combining NF4 weights, quantized KV, CUDA graphs and MTP self-speculative decoding. Reports 20.2 tok/s at 16K context versus 1.6-1.8 tok/s at the start, 5.4 GB model memory, and KL 0.146 for full NF4.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "looped-latent-language-es",
+    "title": "looped-latent-language-es",
+    "authors": "DavidFlorez",
+    "date": "2026-11-23",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/DavidFlorez/looped-latent-language-es"
+    },
+    "repo": "DavidFlorez/looped-latent-language-es",
+    "summary": "Tests whether a variable-loop transformer decodes via English when translating from Spanish, over 1-5 loop passes. Logit-lens decoding is near 0% English in prelude and core, then 67.1%-67.8% English at coda layer 19 (es→fr), before 96.0%-96.7% final accuracy. A row-norm rescaled lm_head control is included.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "looped-reasoning-hidden-step",
+    "title": "Looped reasoning: where the hidden step lives",
+    "authors": "Lohitha0607",
+    "date": "2026-11-27",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Lohitha0607/looped-reasoning"
+    },
+    "repo": "Lohitha0607/looped-reasoning",
+    "summary": "Trains a toy looped model from scratch and probes Inkling 2 Mini via NDIF. On two-step puzzles, a linear probe reads the hidden middle step at the start name at layer 12, rising across loop runs from 36% to 41% to 46% (control 7-9%, chance 6%), on 590 puzzles.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "loopahead-foresight-guided-speculative-decoding",
+    "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+    "authors": "Ziyang Ma, Zihong Zhang, Tinghao Dong, Zuchao Li, et al.",
+    "org": "Wuhan University",
+    "date": "2026-10-12",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "paper": "https://openreview.net/forum?id=kwTFlHbCax",
+      "code": "https://github.com/whucs21Mzy/loopahead"
+    },
+    "repo": "whucs21Mzy/loopahead",
+    "summary": "Training-free speculative decoder in SGLang for looped and recurrent transformers. Early-loop predictions extend draft trees, and the full-depth model verifies. Mean decode speedup over native SGLang AR on RTX 3090 is 3.75× on Ouro-1.4B and 4.82× on Ouro-2.6B, up to 7.97× on TinyLlama.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "gated-loops-small-scale-study",
+    "title": "Gated Loops",
+    "authors": "123123213weqw",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "dynamic-depth",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/123123213weqw/gated-loops"
+    },
+    "repo": "123123213weqw/gated-loops",
+    "summary": "Small-scale study of looped transformers with learned depth gates. On pointer chasing, a looped 4-layer stack solves h hops when loops ≥ h, matching unlooped stacks with more parameters. Fine-tuning pretrained LMs with a looped middle block at matched FLOPs is 0.036 ± 0.002 nats worse on SmolLM2-1.7B.",
+    "added": "2026-11-30"
   }
 ]
