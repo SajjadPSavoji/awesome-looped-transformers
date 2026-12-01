@@ -1539,5 +1539,21 @@
     },
     "summary": "LoopAhead is a training-free decoding framework for looped transformers. It uses early bonus logits to sustain longer drafts, and advances them through the pipeline as blocks with shallow tree verification. Across six models and five benchmarks it reports average speedups of 3.75-7.97x over SGLang autoregressive decoding under greedy generation.",
     "added": "2026-12-01"
+  },
+  {
+    "id": "do-looped-transformers-forget-more",
+    "title": "Do Looped Transformers Forget More?",
+    "authors": "vincentlarkin",
+    "date": "2026-12-01",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/vincentlarkin/looping-transformers-paper"
+    },
+    "repo": "vincentlarkin/looping-transformers-paper",
+    "summary": "Code, logs and results comparing catastrophic forgetting in GPT-2-style models under continual pretraining on four months of TemporalWiki edits. A looped model (3 layers × 4 loops) is compared with dense models of equal parameters and equal compute. Three-month forgetting is 0.749 ± 0.044 looped, 0.627 ± 0.004 dense 3-layer and 0.836 ± 0.022 dense 12-layer, over three seeds.",
+    "added": "2026-12-01"
   }
 ]

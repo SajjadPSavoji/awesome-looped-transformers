@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-98-blue)
+![Entries](https://img.shields.io/badge/entries-99-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-01** · [Do Looped Transformers Forget More?](https://github.com/vincentlarkin/looping-transformers-paper) (Training stability)
 - **2026-12-01** · [Mixture of Looped Modalities](https://arxiv.org/abs/2611.41582) (Looped diffusion transformers)
 - **2026-12-01** · [IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction](https://arxiv.org/abs/2611.41178) (Vision and geometry)
 - **2026-12-01** · [What Survives a Loop? A Shared Decision Model for Encoders and Decoders](https://arxiv.org/abs/2611.40948) (Mixture-of-loops and routing)
@@ -27,7 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-11-30** · [Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting](https://arxiv.org/abs/2611.38273) (Inference efficiency)
 - **2026-11-30** · [Rectifying Latent Dynamics inside Looped Transformers](https://arxiv.org/abs/2611.37814) (Training stability)
 - **2026-11-30** · [Looped reasoning: where the hidden step lives](https://github.com/Lohitha0607/looped-reasoning) (Latent reasoning)
-- **2026-11-30** · [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567) (Training stability)
 
 ## Contents
 
@@ -42,8 +42,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - [📐 Theory & Reasoning](#-theory--reasoning) (17)
   - [Expressivity results](#expressivity-results) (5)
   - [Latent reasoning](#latent-reasoning) (12)
-- [⚙️ Efficiency & Training](#-efficiency--training) (45)
-  - [Training stability](#training-stability) (20)
+- [⚙️ Efficiency & Training](#-efficiency--training) (46)
+  - [Training stability](#training-stability) (21)
   - [Inference efficiency](#inference-efficiency) (25)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
@@ -362,7 +362,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (20)</b></summary>
+<summary><b>Training stability (21)</b></summary>
+
+- **[Do Looped Transformers Forget More?](https://github.com/vincentlarkin/looping-transformers-paper)**  
+  vincentlarkin · *GitHub* · 2026-12-01 · `💻 code / results`  
+  [[Code](https://github.com/vincentlarkin/looping-transformers-paper)] ![GitHub stars](https://img.shields.io/github/stars/vincentlarkin/looping-transformers-paper?style=social)  
+  Code, logs and results comparing catastrophic forgetting in GPT-2-style models under continual pretraining on four months of TemporalWiki edits. A looped model (3 layers × 4 loops) is compared with dense models of equal parameters and equal compute. Three-month forgetting is 0.749 ± 0.044 looped, 0.627 ± 0.004 dense 3-layer and 0.836 ± 0.022 dense 12-layer, over three seeds.
 
 - **[Rectifying Latent Dynamics inside Looped Transformers](https://arxiv.org/abs/2611.37814)**  
   Jizhihui Liu, Mingyue Guo, Jinpeng Wang, Lu Wang, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
