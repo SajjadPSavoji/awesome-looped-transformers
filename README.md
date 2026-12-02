@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-99-blue)
+![Entries](https://img.shields.io/badge/entries-103-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,10 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-02** · [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://github.com/AFARI-Research/LoopDrive) (Robotics and policies)
+- **2026-12-02** · [tigerisaac/platonic-wiretap](https://github.com/tigerisaac/platonic-wiretap) (Latent reasoning)
+- **2026-12-02** · [kobkrit/tiny-loop-transformer](https://github.com/kobkrit/tiny-loop-transformer) (Latent reasoning)
+- **2026-12-02** · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](https://arxiv.org/abs/2612.00989) (Inference efficiency)
 - **2026-12-01** · [Do Looped Transformers Forget More?](https://github.com/vincentlarkin/looping-transformers-paper) (Training stability)
 - **2026-12-01** · [Mixture of Looped Modalities](https://arxiv.org/abs/2611.41582) (Looped diffusion transformers)
 - **2026-12-01** · [IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction](https://arxiv.org/abs/2611.41178) (Vision and geometry)
@@ -24,27 +28,23 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-11-30** · [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694) (Inference efficiency)
 - **2026-11-30** · [MoTA: Moment-Tilted Attention for Looped Transformers](https://arxiv.org/abs/2611.39477) (Mixture-of-loops and routing)
 - **2026-11-30** · [VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies](https://arxiv.org/abs/2611.39287) (Robotics and policies)
-- **2026-11-30** · [Gated Loops](https://github.com/123123213weqw/gated-loops) (Dynamic depth and halting)
-- **2026-11-30** · [Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting](https://arxiv.org/abs/2611.38273) (Inference efficiency)
-- **2026-11-30** · [Rectifying Latent Dynamics inside Looped Transformers](https://arxiv.org/abs/2611.37814) (Training stability)
-- **2026-11-30** · [Looped reasoning: where the hidden step lives](https://github.com/Lohitha0607/looped-reasoning) (Latent reasoning)
 
 ## Contents
 
 - [🔁 Architectures](#-architectures) (12)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (4)
   - [Dynamic depth and halting](#dynamic-depth-and-halting) (8)
-- [🖼️ Beyond Language](#-beyond-language) (18)
+- [🖼️ Beyond Language](#-beyond-language) (19)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (4)
   - [Vision and geometry](#vision-and-geometry) (12)
   - [World models](#world-models) (1)
-  - [Robotics and policies](#robotics-and-policies) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (17)
+  - [Robotics and policies](#robotics-and-policies) (2)
+- [📐 Theory & Reasoning](#-theory--reasoning) (19)
   - [Expressivity results](#expressivity-results) (5)
-  - [Latent reasoning](#latent-reasoning) (12)
-- [⚙️ Efficiency & Training](#-efficiency--training) (46)
+  - [Latent reasoning](#latent-reasoning) (14)
+- [⚙️ Efficiency & Training](#-efficiency--training) (47)
   - [Training stability](#training-stability) (21)
-  - [Inference efficiency](#inference-efficiency) (25)
+  - [Inference efficiency](#inference-efficiency) (26)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -243,7 +243,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="robotics-and-policies"></a>
 
 <details>
-<summary><b>Robotics and policies (1)</b></summary>
+<summary><b>Robotics and policies (2)</b></summary>
+
+- **[LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://github.com/AFARI-Research/LoopDrive)**  
+  Afari Intelligent Drive · *GitHub* · 2026-12-02 · `💻 code / results`  
+  [[Code](https://github.com/AFARI-Research/LoopDrive)] [[Project](https://victorvv-1024.github.io/LoopDrive/)] ![GitHub stars](https://img.shields.io/github/stars/AFARI-Research/LoopDrive?style=social)  
+  Camera-based end-to-end driving planner built on DrivoR. The perception encoder and trajectory decoder are looped with shared blocks. The looped encoder is distilled from DINOv2 on ImageNet, then adapted to NAVSIM driving with LoRA. Reports 48% fewer parameters and 16.5% less compute than DrivoR. Checkpoints are not yet released.
 
 - **[VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies](https://arxiv.org/abs/2611.39287)**  
   A Adith · *Preprint* · 2026-11-29 · `📝 preprint`  
@@ -291,7 +296,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (12)</b></summary>
+<summary><b>Latent reasoning (14)</b></summary>
+
+- **[tigerisaac/platonic-wiretap](https://github.com/tigerisaac/platonic-wiretap)**  
+  tigerisaac · *GitHub* · 2026-12-02 · `💻 code / results`  
+  [[Code](https://github.com/tigerisaac/platonic-wiretap)] ![GitHub stars](https://img.shields.io/github/stars/tigerisaac/platonic-wiretap?style=social)  
+  Reads the hidden states of the looped model Ouro using frozen Qwen3-1.7B-Base and SmolLM3-3B-Base readers. Each reader uses one closed-form Procrustes rotation fit on 1-hop facts. Recovers unspoken 2-hop answers from Ouro-1.4B's last loop in 76% of cases (0% null). Telling feigned from genuine uncertainty fails (AUROC 0.4–0.6).
+
+- **[kobkrit/tiny-loop-transformer](https://github.com/kobkrit/tiny-loop-transformer)**  
+  kobkrit · *GitHub* · 2026-12-02 · `💻 code / results`  
+  [[Code](https://github.com/kobkrit/tiny-loop-transformer)] ![GitHub stars](https://img.shields.io/github/stars/kobkrit/tiny-loop-transformer?style=social)  
+  Trains tiny looped transformers from scratch (197K–3.5M layer parameters) on pointer-chasing reasoning, memorization and TinyStories. Over 10 seeds, 1×8 averages 84.8% against 73.3% for 8×1 at the same compute. Looping does not add memory: 2×4 scores 56.6% against 63.5% for 2×1. Results vary widely across seeds.
 
 - **[Looped reasoning: where the hidden step lives](https://github.com/Lohitha0607/looped-reasoning)**  
   Lohitha0607 · *GitHub* · 2026-11-27 · `💻 code / results`  
@@ -474,7 +489,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (25)</b></summary>
+<summary><b>Inference efficiency (26)</b></summary>
+
+- **[Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](https://arxiv.org/abs/2612.00989)**  
+  Peihao Yang, Bo Gao, Teng Ma, Tinghe Zhu, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.00989)]  
+  Studies native self-speculation for loop transformers: drafts come from fewer loop iterations, and full-depth verification keeps the target distribution. Reports mean vLLM speedups of 1.85× on Huginn, 1.93× on Parcae and 1.83× on Ouro, across four benchmarks with target depths of 4 to 32. On Huginn's HumanEval and MT-Bench workloads, a trained EAGLE-1 drafter is faster at depth 8.
 
 - **[Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694)**  
   Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, et al. · *Preprint* · 2026-11-29 · `📝 preprint`  

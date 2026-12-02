@@ -1555,5 +1555,70 @@
     "repo": "vincentlarkin/looping-transformers-paper",
     "summary": "Code, logs and results comparing catastrophic forgetting in GPT-2-style models under continual pretraining on four months of TemporalWiki edits. A looped model (3 layers × 4 loops) is compared with dense models of equal parameters and equal compute. Three-month forgetting is 0.749 ± 0.044 looped, 0.627 ± 0.004 dense 3-layer and 0.836 ± 0.022 dense 12-layer, over three seeds.",
     "added": "2026-12-01"
+  },
+  {
+    "id": "speculative-loop",
+    "title": "Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers",
+    "authors": "Peihao Yang, Bo Gao, Teng Ma, Tinghe Zhu, et al.",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00989"
+    },
+    "summary": "Studies native self-speculation for loop transformers: drafts come from fewer loop iterations, and full-depth verification keeps the target distribution. Reports mean vLLM speedups of 1.85× on Huginn, 1.93× on Parcae and 1.83× on Ouro, across four benchmarks with target depths of 4 to 32. On Huginn's HumanEval and MT-Bench workloads, a trained EAGLE-1 drafter is faster at depth 8.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "loopdrive",
+    "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, et al.",
+    "org": "Afari Intelligent Drive",
+    "date": "2026-12-02",
+    "venue": "GitHub",
+    "category": "robotics",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AFARI-Research/LoopDrive",
+      "project": "https://victorvv-1024.github.io/LoopDrive/"
+    },
+    "repo": "AFARI-Research/LoopDrive",
+    "summary": "Camera-based end-to-end driving planner built on DrivoR. The perception encoder and trajectory decoder are looped with shared blocks. The looped encoder is distilled from DINOv2 on ImageNet, then adapted to NAVSIM driving with LoRA. Reports 48% fewer parameters and 16.5% less compute than DrivoR. Checkpoints are not yet released.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "platonic-wiretap",
+    "title": "tigerisaac/platonic-wiretap",
+    "authors": "tigerisaac",
+    "date": "2026-12-02",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tigerisaac/platonic-wiretap"
+    },
+    "repo": "tigerisaac/platonic-wiretap",
+    "summary": "Reads the hidden states of the looped model Ouro using frozen Qwen3-1.7B-Base and SmolLM3-3B-Base readers. Each reader uses one closed-form Procrustes rotation fit on 1-hop facts. Recovers unspoken 2-hop answers from Ouro-1.4B's last loop in 76% of cases (0% null). Telling feigned from genuine uncertainty fails (AUROC 0.4–0.6).",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "tiny-loop-transformer",
+    "title": "kobkrit/tiny-loop-transformer",
+    "authors": "kobkrit",
+    "date": "2026-12-02",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/kobkrit/tiny-loop-transformer"
+    },
+    "repo": "kobkrit/tiny-loop-transformer",
+    "summary": "Trains tiny looped transformers from scratch (197K–3.5M layer parameters) on pointer-chasing reasoning, memorization and TinyStories. Over 10 seeds, 1×8 averages 84.8% against 73.3% for 8×1 at the same compute. Looping does not add memory: 2×4 scores 56.6% against 63.5% for 2×1. Results vary widely across seeds.",
+    "added": "2026-12-02"
   }
 ]
