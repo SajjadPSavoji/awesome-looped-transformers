@@ -1651,5 +1651,54 @@
     },
     "summary": "Runs a shared transformer stack forward under a prefix mask and backward, in reverse block order, under a suffix mask, then joins the two pooled states in a bi-LSTM read-out. At matched FLOPs it has 3.6× fewer parameters than a ViT on CIFAR-10. It comes within 0.5 dB of a UNet on synthetic underwater restoration.",
     "added": "2026-12-03"
+  },
+  {
+    "id": "looped-tetris",
+    "title": "centillex-labs/looped-tetris",
+    "authors": "centillex-labs",
+    "date": "2026-12-03",
+    "venue": "GitHub",
+    "category": "games",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/centillex-labs/looped-tetris"
+    },
+    "repo": "centillex-labs/looped-tetris",
+    "summary": "A ~500K-parameter looped transformer (1 prelude block, 2 shared core blocks looped K times, 1 coda block) trained to play 10×20 Tetris. A low-rank inter-loop gate lets it run more loops at test time than in training. Tools compare loop counts on matched 7-bag sequences by lines cleared, survival, regret and latency. The README reports no results.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "looper-qwen36-recurrent-depth-retrofit",
+    "title": "BrogliElettorali/Looper",
+    "authors": "BrogliElettorali",
+    "date": "2026-12-03",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/BrogliElettorali/Looper",
+      "model": "https://huggingface.co/UnfitRuler/Looped-Qwen3.6-35B-A3B-MLX"
+    },
+    "repo": "BrogliElettorali/Looper",
+    "summary": "Adds looping to frozen 4-bit Qwen3.6-35B-A3B in MLX: layers 12–27 run T times, trained through a 17.8M-parameter adapter, with DFlash2 speculative decoding. On 40 tasks (HumanEval, GSM8K, tool calls), stock T=1 scores 18/40 (14 HumanEval cap hits) and looped T=2+CD 37/40. The baseline has no adapter.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "looped-sha256-transformer",
+    "title": "A looped transformer that computes SHA-256",
+    "authors": "Florian Fischer",
+    "date": "2026-11-27",
+    "venue": "GitHub",
+    "category": "expressivity",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/fischerf/looped-sha256-transformer"
+    },
+    "repo": "fischerf/looped-sha256-transformer",
+    "summary": "One 4-layer transformer block with weights set by formula, not training, applied once per SHA-256 compression round, computes digests bit-exactly. All 1,976 tested message lengths (0–1,975 bytes) were correct in float64. A streaming variant was tested up to 100,000 bytes. It supports a working paper on how much numerical precision exact transformer programs need.",
+    "added": "2026-12-03"
   }
 ]

@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-105-blue)
+![Entries](https://img.shields.io/badge/entries-108-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,8 +16,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-03** · [centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris) (Games and planning)
+- **2026-12-03** · [BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper) (Inference efficiency)
 - **2026-12-03** · [LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418) (Inference efficiency)
 - **2026-12-03** · [BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision](https://arxiv.org/abs/2612.03102) (Vision and geometry)
+- **2026-12-03** · [A looped transformer that computes SHA-256](https://github.com/fischerf/looped-sha256-transformer) (Expressivity results)
 - **2026-12-02** · [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://github.com/AFARI-Research/LoopDrive) (Robotics and policies)
 - **2026-12-02** · [tigerisaac/platonic-wiretap](https://github.com/tigerisaac/platonic-wiretap) (Latent reasoning)
 - **2026-12-02** · [kobkrit/tiny-loop-transformer](https://github.com/kobkrit/tiny-loop-transformer) (Latent reasoning)
@@ -25,26 +28,24 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-01** · [Do Looped Transformers Forget More?](https://github.com/vincentlarkin/looping-transformers-paper) (Training stability)
 - **2026-12-01** · [Mixture of Looped Modalities](https://arxiv.org/abs/2611.41582) (Looped diffusion transformers)
 - **2026-12-01** · [IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction](https://arxiv.org/abs/2611.41178) (Vision and geometry)
-- **2026-12-01** · [What Survives a Loop? A Shared Decision Model for Encoders and Decoders](https://arxiv.org/abs/2611.40948) (Mixture-of-loops and routing)
-- **2026-12-01** · [Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.40037) (Inference efficiency)
-- **2026-11-30** · [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694) (Inference efficiency)
 
 ## Contents
 
 - [🔁 Architectures](#-architectures) (12)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (4)
   - [Dynamic depth and halting](#dynamic-depth-and-halting) (8)
-- [🖼️ Beyond Language](#-beyond-language) (20)
+- [🖼️ Beyond Language](#-beyond-language) (21)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (4)
   - [Vision and geometry](#vision-and-geometry) (13)
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
-- [📐 Theory & Reasoning](#-theory--reasoning) (19)
-  - [Expressivity results](#expressivity-results) (5)
+  - [Games and planning](#games-and-planning) (1)
+- [📐 Theory & Reasoning](#-theory--reasoning) (20)
+  - [Expressivity results](#expressivity-results) (6)
   - [Latent reasoning](#latent-reasoning) (14)
-- [⚙️ Efficiency & Training](#-efficiency--training) (48)
+- [⚙️ Efficiency & Training](#-efficiency--training) (49)
   - [Training stability](#training-stability) (21)
-  - [Inference efficiency](#inference-efficiency) (27)
+  - [Inference efficiency](#inference-efficiency) (28)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -262,6 +263,18 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 </details>
 
+<a id="games-and-planning"></a>
+
+<details>
+<summary><b>Games and planning (1)</b></summary>
+
+- **[centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris)**  
+  centillex-labs · *GitHub* · 2026-12-03 · `💻 code / results`  
+  [[Code](https://github.com/centillex-labs/looped-tetris)] ![GitHub stars](https://img.shields.io/github/stars/centillex-labs/looped-tetris?style=social)  
+  A ~500K-parameter looped transformer (1 prelude block, 2 shared core blocks looped K times, 1 coda block) trained to play 10×20 Tetris. A low-rank inter-loop gate lets it run more loops at test time than in training. Tools compare loop counts on matched 7-bag sequences by lines cleared, survival, regret and latency. The README reports no results.
+
+</details>
+
 ## 📐 Theory & Reasoning
 
 *Expressivity and algorithmic reasoning.*
@@ -269,7 +282,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="expressivity-results"></a>
 
 <details>
-<summary><b>Expressivity results (5)</b></summary>
+<summary><b>Expressivity results (6)</b></summary>
+
+- **[A looped transformer that computes SHA-256](https://github.com/fischerf/looped-sha256-transformer)**  
+  Florian Fischer · *GitHub* · 2026-11-27 · `💻 code / results`  
+  [[Code](https://github.com/fischerf/looped-sha256-transformer)] ![GitHub stars](https://img.shields.io/github/stars/fischerf/looped-sha256-transformer?style=social)  
+  One 4-layer transformer block with weights set by formula, not training, applied once per SHA-256 compression round, computes digests bit-exactly. All 1,976 tested message lengths (0–1,975 bytes) were correct in float64. A streaming variant was tested up to 100,000 bytes. It supports a working paper on how much numerical precision exact transformer programs need.
 
 - **[What Makes Recurrence Generalize Across Lengths?](https://arxiv.org/abs/2611.29171)**  
   Yoonsung Jung, Sunghun Jung, Louise Nayeong Koh, Yongjun Choi · *NeurIPS 2026 AXIOM Workshop* · 2026-11-22 · `📄 peer-reviewed`  
@@ -494,7 +512,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (27)</b></summary>
+<summary><b>Inference efficiency (28)</b></summary>
+
+- **[BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper)**  
+  BrogliElettorali · *GitHub* · 2026-12-03 · `💻 code / results`  
+  [[Code](https://github.com/BrogliElettorali/Looper)] [[Model](https://huggingface.co/UnfitRuler/Looped-Qwen3.6-35B-A3B-MLX)] ![GitHub stars](https://img.shields.io/github/stars/BrogliElettorali/Looper?style=social)  
+  Adds looping to frozen 4-bit Qwen3.6-35B-A3B in MLX: layers 12–27 run T times, trained through a 17.8M-parameter adapter, with DFlash2 speculative decoding. On 40 tasks (HumanEval, GSM8K, tool calls), stock T=1 scores 18/40 (14 HumanEval cap hits) and looped T=2+CD 37/40. The baseline has no adapter.
 
 - **[LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418)**  
   Max Planck Institute for Intelligent Systems; ELLIS Institute Tübingen; Tübingen AI Center · *Preprint* · 2026-12-02 · `📝 preprint`  
