@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-103-blue)
+![Entries](https://img.shields.io/badge/entries-105-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-03** · [LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418) (Inference efficiency)
+- **2026-12-03** · [BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision](https://arxiv.org/abs/2612.03102) (Vision and geometry)
 - **2026-12-02** · [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://github.com/AFARI-Research/LoopDrive) (Robotics and policies)
 - **2026-12-02** · [tigerisaac/platonic-wiretap](https://github.com/tigerisaac/platonic-wiretap) (Latent reasoning)
 - **2026-12-02** · [kobkrit/tiny-loop-transformer](https://github.com/kobkrit/tiny-loop-transformer) (Latent reasoning)
@@ -26,25 +28,23 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-01** · [What Survives a Loop? A Shared Decision Model for Encoders and Decoders](https://arxiv.org/abs/2611.40948) (Mixture-of-loops and routing)
 - **2026-12-01** · [Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.40037) (Inference efficiency)
 - **2026-11-30** · [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694) (Inference efficiency)
-- **2026-11-30** · [MoTA: Moment-Tilted Attention for Looped Transformers](https://arxiv.org/abs/2611.39477) (Mixture-of-loops and routing)
-- **2026-11-30** · [VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies](https://arxiv.org/abs/2611.39287) (Robotics and policies)
 
 ## Contents
 
 - [🔁 Architectures](#-architectures) (12)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (4)
   - [Dynamic depth and halting](#dynamic-depth-and-halting) (8)
-- [🖼️ Beyond Language](#-beyond-language) (19)
+- [🖼️ Beyond Language](#-beyond-language) (20)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (4)
-  - [Vision and geometry](#vision-and-geometry) (12)
+  - [Vision and geometry](#vision-and-geometry) (13)
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
 - [📐 Theory & Reasoning](#-theory--reasoning) (19)
   - [Expressivity results](#expressivity-results) (5)
   - [Latent reasoning](#latent-reasoning) (14)
-- [⚙️ Efficiency & Training](#-efficiency--training) (47)
+- [⚙️ Efficiency & Training](#-efficiency--training) (48)
   - [Training stability](#training-stability) (21)
-  - [Inference efficiency](#inference-efficiency) (26)
+  - [Inference efficiency](#inference-efficiency) (27)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -164,7 +164,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="vision-and-geometry"></a>
 
 <details>
-<summary><b>Vision and geometry (12)</b></summary>
+<summary><b>Vision and geometry (13)</b></summary>
+
+- **[BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision](https://arxiv.org/abs/2612.03102)**  
+  Zhuoran Zheng · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.03102)]  
+  Runs a shared transformer stack forward under a prefix mask and backward, in reverse block order, under a suffix mask, then joins the two pooled states in a bi-LSTM read-out. At matched FLOPs it has 3.6× fewer parameters than a ViT on CIFAR-10. It comes within 0.5 dB of a UNet on synthetic underwater restoration.
 
 - **[IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction](https://arxiv.org/abs/2611.41178)**  
   Guanfeng Tang, Renkai Luo, Cheng Dai, Siming Li, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
@@ -489,7 +494,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (26)</b></summary>
+<summary><b>Inference efficiency (27)</b></summary>
+
+- **[LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418)**  
+  Max Planck Institute for Intelligent Systems; ELLIS Institute Tübingen; Tübingen AI Center · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.03418)]  
+  Self-speculative decoding for looped LMs. One shallow loop with low-rank adapters drafts a block of tokens in parallel as a diffusion drafter, and a token-tree scheduler overlaps drafting with verification at deeper depths. On Ouro-1.4B with greedy decoding: up to 5.76× speedup with bitwise-identical outputs and up to 8.7× fewer sequential recurrence steps.
 
 - **[Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](https://arxiv.org/abs/2612.00989)**  
   Peihao Yang, Bo Gao, Teng Ma, Tinghe Zhu, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  

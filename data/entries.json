@@ -1620,5 +1620,36 @@
     "repo": "kobkrit/tiny-loop-transformer",
     "summary": "Trains tiny looped transformers from scratch (197K–3.5M layer parameters) on pointer-chasing reasoning, memorization and TinyStories. Over 10 seeds, 1×8 averages 84.8% against 73.3% for 8×1 at the same compute. Looping does not add memory: 2×4 scores 56.6% against 63.5% for 2×1. Results vary widely across seeds.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "loopd-diffusion-drafting",
+    "title": "LoopD: Diffusion Drafting for Looped Language Models",
+    "authors": "Wanqi Yang, Shiwei Liu",
+    "org": "Max Planck Institute for Intelligent Systems; ELLIS Institute Tübingen; Tübingen AI Center",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.03418"
+    },
+    "summary": "Self-speculative decoding for looped LMs. One shallow loop with low-rank adapters drafts a block of tokens in parallel as a diffusion drafter, and a token-tree scheduler overlaps drafting with verification at deeper depths. On Ouro-1.4B with greedy decoding: up to 5.76× speedup with bitwise-identical outputs and up to 8.7× fewer sequential recurrence steps.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "biloopformer",
+    "title": "BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision",
+    "authors": "Zhuoran Zheng",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "vision-geometry",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.03102"
+    },
+    "summary": "Runs a shared transformer stack forward under a prefix mask and backward, in reverse block order, under a suffix mask, then joins the two pooled states in a bi-LSTM read-out. At matched FLOPs it has 3.6× fewer parameters than a ViT on CIFAR-10. It comes within 0.5 dB of a UNet on synthetic underwater restoration.",
+    "added": "2026-12-03"
   }
 ]

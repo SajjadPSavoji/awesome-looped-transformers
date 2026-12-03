@@ -36,6 +36,10 @@
       {
         "id": "robotics",
         "title": "Robotics and policies"
+      },
+      {
+        "id": "games",
+        "title": "Games and planning"
       }
     ]
   },
@@ -70,6 +74,12 @@
         "title": "Inference efficiency"
       }
     ]
+  },
+  {
+    "id": "surveys",
+    "title": "Surveys and Reading Lists",
+    "emoji": "🧪",
+    "blurb": "Surveys and curated collections of looped-transformer research."
   },
   {
     "id": "foundations",
