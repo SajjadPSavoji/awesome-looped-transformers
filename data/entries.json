@@ -1700,5 +1700,37 @@
     "repo": "fischerf/looped-sha256-transformer",
     "summary": "One 4-layer transformer block with weights set by formula, not training, applied once per SHA-256 compression round, computes digests bit-exactly. All 1,976 tested message lengths (0–1,975 bytes) were correct in float64. A streaming variant was tested up to 100,000 bytes. It supports a working paper on how much numerical precision exact transformer programs need.",
     "added": "2026-12-03"
+  },
+  {
+    "id": "bucle",
+    "title": "acidtib/bucle",
+    "authors": "acidtib",
+    "date": "2026-11-22",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/acidtib/bucle"
+    },
+    "repo": "acidtib/bucle",
+    "summary": "Inference engine for looped models, written in Rust and CUDA. Runs Inkling 2 Mini GGUF quants on Pascal GPUs and serves OpenAI and Anthropic APIs. Reports UD-Q4_K_XL decode of 20.2–32.1 tok/s at 1x on GTX 1080, P100 and P40. Q4 quants pick the same top-1 token as Q8_0 96.7–96.8% of the time.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "birkhoff-loop",
+    "title": "iancuuandrei/birkhoff-inkling",
+    "authors": "iancuuandrei",
+    "date": "2026-12-03",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/iancuuandrei/birkhoff-inkling"
+    },
+    "repo": "iancuuandrei/birkhoff-inkling",
+    "summary": "Single-GPU pretraining and iso-FLOPs ablation suite for a 16-layer looped Transformer (4 prelude + 8 shared core looped 3 times + 4 coda = 32 logical layers). Uses doubly stochastic Birkhoff hyper-connections to keep residuals stable across loops, plus N-gram hash memory. Five models trained on FineWeb10B are compared with a standard 32-layer baseline.",
+    "added": "2026-12-04"
   }
 ]

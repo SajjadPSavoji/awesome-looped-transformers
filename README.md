@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-108-blue)
+![Entries](https://img.shields.io/badge/entries-110-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-04** · [iancuuandrei/birkhoff-inkling](https://github.com/iancuuandrei/birkhoff-inkling) (Training stability)
+- **2026-12-04** · [acidtib/bucle](https://github.com/acidtib/bucle) (Inference efficiency)
 - **2026-12-03** · [centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris) (Games and planning)
 - **2026-12-03** · [BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper) (Inference efficiency)
 - **2026-12-03** · [LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418) (Inference efficiency)
@@ -26,8 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-02** · [kobkrit/tiny-loop-transformer](https://github.com/kobkrit/tiny-loop-transformer) (Latent reasoning)
 - **2026-12-02** · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](https://arxiv.org/abs/2612.00989) (Inference efficiency)
 - **2026-12-01** · [Do Looped Transformers Forget More?](https://github.com/vincentlarkin/looping-transformers-paper) (Training stability)
-- **2026-12-01** · [Mixture of Looped Modalities](https://arxiv.org/abs/2611.41582) (Looped diffusion transformers)
-- **2026-12-01** · [IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction](https://arxiv.org/abs/2611.41178) (Vision and geometry)
 
 ## Contents
 
@@ -43,9 +43,9 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - [📐 Theory & Reasoning](#-theory--reasoning) (20)
   - [Expressivity results](#expressivity-results) (6)
   - [Latent reasoning](#latent-reasoning) (14)
-- [⚙️ Efficiency & Training](#-efficiency--training) (49)
-  - [Training stability](#training-stability) (21)
-  - [Inference efficiency](#inference-efficiency) (28)
+- [⚙️ Efficiency & Training](#-efficiency--training) (51)
+  - [Training stability](#training-stability) (22)
+  - [Inference efficiency](#inference-efficiency) (29)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -400,7 +400,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (21)</b></summary>
+<summary><b>Training stability (22)</b></summary>
+
+- **[iancuuandrei/birkhoff-inkling](https://github.com/iancuuandrei/birkhoff-inkling)**  
+  iancuuandrei · *GitHub* · 2026-12-03 · `💻 code / results`  
+  [[Code](https://github.com/iancuuandrei/birkhoff-inkling)] ![GitHub stars](https://img.shields.io/github/stars/iancuuandrei/birkhoff-inkling?style=social)  
+  Single-GPU pretraining and iso-FLOPs ablation suite for a 16-layer looped Transformer (4 prelude + 8 shared core looped 3 times + 4 coda = 32 logical layers). Uses doubly stochastic Birkhoff hyper-connections to keep residuals stable across loops, plus N-gram hash memory. Five models trained on FineWeb10B are compared with a standard 32-layer baseline.
 
 - **[Do Looped Transformers Forget More?](https://github.com/vincentlarkin/looping-transformers-paper)**  
   vincentlarkin · *GitHub* · 2026-12-01 · `💻 code / results`  
@@ -512,7 +517,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (28)</b></summary>
+<summary><b>Inference efficiency (29)</b></summary>
 
 - **[BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper)**  
   BrogliElettorali · *GitHub* · 2026-12-03 · `💻 code / results`  
@@ -543,6 +548,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   Jiajun Fan, Ziwen Wang, Neil He, Changyi Yang, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.38273)]  
   A language model agent receives a looped transformer's weights in a sandbox and a fixed budget of forward requests, then edits the weights (gain scaling plus a readout edit on five hesitation tokens) without retraining. On the manufactured Ouro model, relative gain on held-out math grows from 6% at three loops to 72% at sixteen.
+
+- **[acidtib/bucle](https://github.com/acidtib/bucle)**  
+  acidtib · *GitHub* · 2026-11-22 · `💻 code / results`  
+  [[Code](https://github.com/acidtib/bucle)] ![GitHub stars](https://img.shields.io/github/stars/acidtib/bucle?style=social)  
+  Inference engine for looped models, written in Rust and CUDA. Runs Inkling 2 Mini GGUF quants on Pascal GPUs and serves OpenAI and Anthropic APIs. Reports UD-Q4_K_XL decode of 20.2–32.1 tok/s at 1x on GTX 1080, P100 and P40. Q4 quants pick the same top-1 token as Q8_0 96.7–96.8% of the time.
 
 - **[LoopCache: Accelerating Long-Context Self-Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.24301)**  
   Peking University · *Preprint* · 2026-11-18 · `📝 preprint`  
