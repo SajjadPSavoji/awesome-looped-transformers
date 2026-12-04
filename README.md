@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-110-blue)
+![Entries](https://img.shields.io/badge/entries-112-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,7 +16,9 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-04** · [xupremix/looped-ablation](https://github.com/xupremix/looped-ablation) (Training stability)
 - **2026-12-04** · [iancuuandrei/birkhoff-inkling](https://github.com/iancuuandrei/birkhoff-inkling) (Training stability)
+- **2026-12-04** · [Looped transformers on mazes: train small, solve big by thinking longer](https://moerlemans.github.io/2026/12/04/looped-transformer-mazes.html) (Games and planning)
 - **2026-12-04** · [acidtib/bucle](https://github.com/acidtib/bucle) (Inference efficiency)
 - **2026-12-03** · [centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris) (Games and planning)
 - **2026-12-03** · [BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper) (Inference efficiency)
@@ -26,25 +28,23 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-02** · [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://github.com/AFARI-Research/LoopDrive) (Robotics and policies)
 - **2026-12-02** · [tigerisaac/platonic-wiretap](https://github.com/tigerisaac/platonic-wiretap) (Latent reasoning)
 - **2026-12-02** · [kobkrit/tiny-loop-transformer](https://github.com/kobkrit/tiny-loop-transformer) (Latent reasoning)
-- **2026-12-02** · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](https://arxiv.org/abs/2612.00989) (Inference efficiency)
-- **2026-12-01** · [Do Looped Transformers Forget More?](https://github.com/vincentlarkin/looping-transformers-paper) (Training stability)
 
 ## Contents
 
 - [🔁 Architectures](#-architectures) (12)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (4)
   - [Dynamic depth and halting](#dynamic-depth-and-halting) (8)
-- [🖼️ Beyond Language](#-beyond-language) (21)
+- [🖼️ Beyond Language](#-beyond-language) (22)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (4)
   - [Vision and geometry](#vision-and-geometry) (13)
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
-  - [Games and planning](#games-and-planning) (1)
+  - [Games and planning](#games-and-planning) (2)
 - [📐 Theory & Reasoning](#-theory--reasoning) (20)
   - [Expressivity results](#expressivity-results) (6)
   - [Latent reasoning](#latent-reasoning) (14)
-- [⚙️ Efficiency & Training](#-efficiency--training) (51)
-  - [Training stability](#training-stability) (22)
+- [⚙️ Efficiency & Training](#-efficiency--training) (52)
+  - [Training stability](#training-stability) (23)
   - [Inference efficiency](#inference-efficiency) (29)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
@@ -266,12 +266,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="games-and-planning"></a>
 
 <details>
-<summary><b>Games and planning (1)</b></summary>
+<summary><b>Games and planning (2)</b></summary>
 
 - **[centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris)**  
   centillex-labs · *GitHub* · 2026-12-03 · `💻 code / results`  
   [[Code](https://github.com/centillex-labs/looped-tetris)] ![GitHub stars](https://img.shields.io/github/stars/centillex-labs/looped-tetris?style=social)  
   A ~500K-parameter looped transformer (1 prelude block, 2 shared core blocks looped K times, 1 coda block) trained to play 10×20 Tetris. A low-rank inter-loop gate lets it run more loops at test time than in training. Tools compare loop counts on matched 7-bag sequences by lines cleared, survival, regret and latency. The README reports no results.
+
+- **[Looped transformers on mazes: train small, solve big by thinking longer](https://moerlemans.github.io/2026/12/04/looped-transformer-mazes.html)**  
+  moerlemans · *GitHub* · 2026-11-27 · `💻 code / results`  
+  [[Post](https://moerlemans.github.io/2026/12/04/looped-transformer-mazes.html)] [[Code](https://github.com/moerlemans/looped-transformers-maze)] ![GitHub stars](https://img.shields.io/github/stars/moerlemans/looped-transformers-maze?style=social)  
+  A 0.88M-parameter looped transformer (prelude, 2 shared core blocks, coda) trained on 5×5 to 12×12 mazes with 30 passes, using truncated backprop, a progressive loss and clipped 2D RoPE. Looping longer at test time solves larger mazes: 25×25 rises from 2% at 30 passes to 89.5% at 1500 passes; 33×33 reaches 61.5%.
 
 </details>
 
@@ -400,7 +405,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (22)</b></summary>
+<summary><b>Training stability (23)</b></summary>
+
+- **[xupremix/looped-ablation](https://github.com/xupremix/looped-ablation)**  
+  xupremix · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/xupremix/looped-ablation)] ![GitHub stars](https://img.shields.io/github/stars/xupremix/looped-ablation?style=social)  
+  Ablation comparing 4-layer looped transformer variants (unbounded, normed, gated workspace with deep supervision) against 4L and 16L baselines on four synthetic tasks, run on an RTX 3060. The gated deep-supervision variant (13.74M params, T=4) reports 63.25% ID and 29.83% OOD exact match, versus 16.08% OOD for the 50.65M-param Deep-16L baseline.
 
 - **[iancuuandrei/birkhoff-inkling](https://github.com/iancuuandrei/birkhoff-inkling)**  
   iancuuandrei · *GitHub* · 2026-12-03 · `💻 code / results`  

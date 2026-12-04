@@ -1732,5 +1732,38 @@
     "repo": "iancuuandrei/birkhoff-inkling",
     "summary": "Single-GPU pretraining and iso-FLOPs ablation suite for a 16-layer looped Transformer (4 prelude + 8 shared core looped 3 times + 4 coda = 32 logical layers). Uses doubly stochastic Birkhoff hyper-connections to keep residuals stable across loops, plus N-gram hash memory. Five models trained on FineWeb10B are compared with a standard 32-layer baseline.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "xupremix-looped-ablation",
+    "title": "xupremix/looped-ablation",
+    "authors": "xupremix",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/xupremix/looped-ablation"
+    },
+    "repo": "xupremix/looped-ablation",
+    "summary": "Ablation comparing 4-layer looped transformer variants (unbounded, normed, gated workspace with deep supervision) against 4L and 16L baselines on four synthetic tasks, run on an RTX 3060. The gated deep-supervision variant (13.74M params, T=4) reports 63.25% ID and 29.83% OOD exact match, versus 16.08% OOD for the 50.65M-param Deep-16L baseline.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "looped-transformers-maze",
+    "title": "Looped transformers on mazes: train small, solve big by thinking longer",
+    "authors": "moerlemans",
+    "date": "2026-11-27",
+    "venue": "GitHub",
+    "category": "games",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/moerlemans/looped-transformers-maze",
+      "post": "https://moerlemans.github.io/2026/12/04/looped-transformer-mazes.html"
+    },
+    "repo": "moerlemans/looped-transformers-maze",
+    "summary": "A 0.88M-parameter looped transformer (prelude, 2 shared core blocks, coda) trained on 5×5 to 12×12 mazes with 30 passes, using truncated backprop, a progressive loss and clipped 2D RoPE. Looping longer at test time solves larger mazes: 25×25 rises from 2% at 30 passes to 89.5% at 1500 passes; 33×33 reaches 61.5%.",
+    "added": "2026-12-04"
   }
 ]
