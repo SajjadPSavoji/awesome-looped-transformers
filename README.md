@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-112-blue)
+![Entries](https://img.shields.io/badge/entries-114-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 ## 🔥 Recently Added
 
 - **2026-12-04** · [xupremix/looped-ablation](https://github.com/xupremix/looped-ablation) (Training stability)
+- **2026-12-04** · [Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation](https://github.com/vonronge/looped-memory-transformers) (Latent reasoning)
+- **2026-12-04** · [LoopedTransformer — CPU-first recurrent-depth AI](https://github.com/rsasaki0109/LoopedTransformer) (Inference efficiency)
 - **2026-12-04** · [iancuuandrei/birkhoff-inkling](https://github.com/iancuuandrei/birkhoff-inkling) (Training stability)
 - **2026-12-04** · [Looped transformers on mazes: train small, solve big by thinking longer](https://moerlemans.github.io/2026/12/04/looped-transformer-mazes.html) (Games and planning)
 - **2026-12-04** · [acidtib/bucle](https://github.com/acidtib/bucle) (Inference efficiency)
@@ -26,8 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-03** · [BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision](https://arxiv.org/abs/2612.03102) (Vision and geometry)
 - **2026-12-03** · [A looped transformer that computes SHA-256](https://github.com/fischerf/looped-sha256-transformer) (Expressivity results)
 - **2026-12-02** · [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://github.com/AFARI-Research/LoopDrive) (Robotics and policies)
-- **2026-12-02** · [tigerisaac/platonic-wiretap](https://github.com/tigerisaac/platonic-wiretap) (Latent reasoning)
-- **2026-12-02** · [kobkrit/tiny-loop-transformer](https://github.com/kobkrit/tiny-loop-transformer) (Latent reasoning)
 
 ## Contents
 
@@ -40,12 +40,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
   - [Games and planning](#games-and-planning) (2)
-- [📐 Theory & Reasoning](#-theory--reasoning) (20)
+- [📐 Theory & Reasoning](#-theory--reasoning) (21)
   - [Expressivity results](#expressivity-results) (6)
-  - [Latent reasoning](#latent-reasoning) (14)
-- [⚙️ Efficiency & Training](#-efficiency--training) (52)
+  - [Latent reasoning](#latent-reasoning) (15)
+- [⚙️ Efficiency & Training](#-efficiency--training) (53)
   - [Training stability](#training-stability) (23)
-  - [Inference efficiency](#inference-efficiency) (29)
+  - [Inference efficiency](#inference-efficiency) (30)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -324,7 +324,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (14)</b></summary>
+<summary><b>Latent reasoning (15)</b></summary>
+
+- **[Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation](https://github.com/vonronge/looped-memory-transformers)**  
+  Frederick von Rönge · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/vonronge/looped-memory-transformers)] ![GitHub stars](https://img.shields.io/github/stars/vonronge/looped-memory-transformers?style=social)  
+  Adds persistent cross-session memory to looped transformers, using multi-head top-2 Kanerva sparse memory, input-free offline sleep loops and a test suite that checks for shortcuts. With 2 sleep loops the sparse memory (192 KiB state) reaches 100.00% mean recall on 3/3 seeds, and it collapses at 8 loops (1.98%). Test-time readout looping raises cross-session 2-hop recall from 15.22% to 29.43%.
 
 - **[tigerisaac/platonic-wiretap](https://github.com/tigerisaac/platonic-wiretap)**  
   tigerisaac · *GitHub* · 2026-12-02 · `💻 code / results`  
@@ -527,7 +532,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (29)</b></summary>
+<summary><b>Inference efficiency (30)</b></summary>
+
+- **[LoopedTransformer — CPU-first recurrent-depth AI](https://github.com/rsasaki0109/LoopedTransformer)**  
+  rsasaki0109 · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/rsasaki0109/LoopedTransformer)] ![GitHub stars](https://img.shields.io/github/stars/rsasaki0109/LoopedTransformer?style=social)  
+  A CPU-only platform that compares looped and non-looped transformers at up to 1.6M parameters and reports cost next to accuracy. On addition, 1 layer × 8 loops beats 1 layer (1.00 vs 0.66). Random-depth training with confidence halting reaches 99.5% using 3.4 loops instead of 8. Per-loop checkpointing cuts training memory by 60%. No model learned parity or pointer chasing.
 
 - **[BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper)**  
   BrogliElettorali · *GitHub* · 2026-12-03 · `💻 code / results`  

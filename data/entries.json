@@ -1765,5 +1765,37 @@
     "repo": "moerlemans/looped-transformers-maze",
     "summary": "A 0.88M-parameter looped transformer (prelude, 2 shared core blocks, coda) trained on 5×5 to 12×12 mazes with 30 passes, using truncated backprop, a progressive loss and clipped 2D RoPE. Looping longer at test time solves larger mazes: 25×25 rises from 2% at 30 passes to 89.5% at 1500 passes; 33×33 reaches 61.5%.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "looped-memory-transformers",
+    "title": "Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation",
+    "authors": "Frederick von Rönge",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/vonronge/looped-memory-transformers"
+    },
+    "repo": "vonronge/looped-memory-transformers",
+    "summary": "Adds persistent cross-session memory to looped transformers, using multi-head top-2 Kanerva sparse memory, input-free offline sleep loops and a test suite that checks for shortcuts. With 2 sleep loops the sparse memory (192 KiB state) reaches 100.00% mean recall on 3/3 seeds, and it collapses at 8 loops (1.98%). Test-time readout looping raises cross-session 2-hop recall from 15.22% to 29.43%.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "rsasaki0109-loopedtransformer",
+    "title": "LoopedTransformer — CPU-first recurrent-depth AI",
+    "authors": "rsasaki0109",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/rsasaki0109/LoopedTransformer"
+    },
+    "repo": "rsasaki0109/LoopedTransformer",
+    "summary": "A CPU-only platform that compares looped and non-looped transformers at up to 1.6M parameters and reports cost next to accuracy. On addition, 1 layer × 8 loops beats 1 layer (1.00 vs 0.66). Random-depth training with confidence halting reaches 99.5% using 3.4 loops instead of 8. Per-loop checkpointing cuts training memory by 60%. No model learned parity or pointer chasing.",
+    "added": "2026-12-04"
   }
 ]
