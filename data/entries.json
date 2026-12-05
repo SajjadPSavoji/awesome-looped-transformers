@@ -1797,5 +1797,21 @@
     "repo": "rsasaki0109/LoopedTransformer",
     "summary": "A CPU-only platform that compares looped and non-looped transformers at up to 1.6M parameters and reports cost next to accuracy. On addition, 1 layer × 8 loops beats 1 layer (1.00 vs 0.66). Random-depth training with confidence halting reaches 99.5% using 3.4 loops instead of 8. Per-loop checkpointing cuts training memory by 60%. No model learned parity or pointer chasing.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "looped-transformer-esp32s3",
+    "title": "A-Caner-Turer/looped-transformer-esp32s3",
+    "authors": "A-Caner-Turer",
+    "date": "2026-12-05",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/A-Caner-Turer/looped-transformer-esp32s3"
+    },
+    "repo": "A-Caner-Turer/looped-transformer-esp32s3",
+    "summary": "Runs weight-shared looped transformers on an ESP32-S3 N16R8 microcontroller. Compares SRAM vs PSRAM placement, INT8/W4A8 quantization, Xtensa PIE SIMD tiling, early exit and TinyML baselines on four time-series and control benchmarks. In single-token streaming at d=96, the 1x6 looped model fits in SRAM and runs at 93.1 Hz, vs 49.2 Hz for a standard 6-layer model in PSRAM.",
+    "added": "2026-12-05"
   }
 ]

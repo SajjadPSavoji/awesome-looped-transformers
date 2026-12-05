@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-114-blue)
+![Entries](https://img.shields.io/badge/entries-115-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-05** · [A-Caner-Turer/looped-transformer-esp32s3](https://github.com/A-Caner-Turer/looped-transformer-esp32s3) (Inference efficiency)
 - **2026-12-04** · [xupremix/looped-ablation](https://github.com/xupremix/looped-ablation) (Training stability)
 - **2026-12-04** · [Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation](https://github.com/vonronge/looped-memory-transformers) (Latent reasoning)
 - **2026-12-04** · [LoopedTransformer — CPU-first recurrent-depth AI](https://github.com/rsasaki0109/LoopedTransformer) (Inference efficiency)
@@ -27,7 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-03** · [LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418) (Inference efficiency)
 - **2026-12-03** · [BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision](https://arxiv.org/abs/2612.03102) (Vision and geometry)
 - **2026-12-03** · [A looped transformer that computes SHA-256](https://github.com/fischerf/looped-sha256-transformer) (Expressivity results)
-- **2026-12-02** · [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://github.com/AFARI-Research/LoopDrive) (Robotics and policies)
 
 ## Contents
 
@@ -43,9 +43,9 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - [📐 Theory & Reasoning](#-theory--reasoning) (21)
   - [Expressivity results](#expressivity-results) (6)
   - [Latent reasoning](#latent-reasoning) (15)
-- [⚙️ Efficiency & Training](#-efficiency--training) (53)
+- [⚙️ Efficiency & Training](#-efficiency--training) (54)
   - [Training stability](#training-stability) (23)
-  - [Inference efficiency](#inference-efficiency) (30)
+  - [Inference efficiency](#inference-efficiency) (31)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -532,7 +532,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (30)</b></summary>
+<summary><b>Inference efficiency (31)</b></summary>
+
+- **[A-Caner-Turer/looped-transformer-esp32s3](https://github.com/A-Caner-Turer/looped-transformer-esp32s3)**  
+  A-Caner-Turer · *GitHub* · 2026-12-05 · `💻 code / results`  
+  [[Code](https://github.com/A-Caner-Turer/looped-transformer-esp32s3)] ![GitHub stars](https://img.shields.io/github/stars/A-Caner-Turer/looped-transformer-esp32s3?style=social)  
+  Runs weight-shared looped transformers on an ESP32-S3 N16R8 microcontroller. Compares SRAM vs PSRAM placement, INT8/W4A8 quantization, Xtensa PIE SIMD tiling, early exit and TinyML baselines on four time-series and control benchmarks. In single-token streaming at d=96, the 1x6 looped model fits in SRAM and runs at 93.1 Hz, vs 49.2 Hz for a standard 6-layer model in PSRAM.
 
 - **[LoopedTransformer — CPU-first recurrent-depth AI](https://github.com/rsasaki0109/LoopedTransformer)**  
   rsasaki0109 · *GitHub* · 2026-12-04 · `💻 code / results`  
