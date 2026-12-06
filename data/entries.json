@@ -1961,5 +1961,22 @@
     "repo": "i1288/tempo",
     "summary": "A 12.5M-parameter looped transformer that refines one internal state per tick and reads its move from it, with no tree search. Trained on 62M Lichess positions with Stockfish labels, it reaches 2228 ± 46 Elo vs Stockfish 19 (UCI_Elo, 8 ticks per move).",
     "added": "2026-12-06"
+  },
+  {
+    "id": "alifejon-looped-transformer",
+    "title": "alifejon/looped-transformer",
+    "authors": "alifejon",
+    "date": "2026-12-06",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/alifejon/looped-transformer",
+      "model": "https://huggingface.co/alifejon/kanana-1.5-2.1b-looped-ttc-v2"
+    },
+    "repo": "alifejon/looped-transformer",
+    "summary": "Converts standard Transformer LLMs (HyperCLOVAX-SEED-0.5B, kanana-1.5-2.1b) into looped transformers on Apple Silicon (MLX). Runs hypothesis tests, zero-shot and uptrained ablations, and six-benchmark comparisons. The looped TTC v2 models report mean scores of 54.46% to 55.25% (0.5B) and 64.02% to 66.36% (2.1B).",
+    "added": "2026-12-06"
   }
 ]

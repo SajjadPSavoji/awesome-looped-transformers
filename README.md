@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-124-blue)
+![Entries](https://img.shields.io/badge/entries-125-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 ## 🔥 Recently Added
 
 - **2026-12-06** · [TALA: Token-Anchored Latent Attention — Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://github.com/ddshif/TALA) (Inference efficiency)
+- **2026-12-06** · [alifejon/looped-transformer](https://github.com/alifejon/looped-transformer) (Training stability)
 - **2026-12-06** · [alfredplpl/looped-moe-guide](https://github.com/alfredplpl/looped-moe-guide) (Mixture-of-loops and routing)
 - **2026-12-06** · [ASH: Activation Snapshot Halting](https://github.com/itsflownium/ash) (Dynamic depth and halting)
 - **2026-12-06** · [Tempo: a chess engine with no search](https://github.com/i1288/tempo) (Games and planning)
@@ -27,7 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-05** · [llevadot11/quantizing-looped-transformers](https://github.com/llevadot11/quantizing-looped-transformers) (Inference efficiency)
 - **2026-12-05** · [zzbcola/Sisyloop](https://github.com/zzbcola/Sisyloop) (Latent reasoning)
 - **2026-12-04** · [xupremix/looped-ablation](https://github.com/xupremix/looped-ablation) (Training stability)
-- **2026-12-04** · [Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation](https://github.com/vonronge/looped-memory-transformers) (Latent reasoning)
 
 ## Contents
 
@@ -43,8 +43,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - [📐 Theory & Reasoning](#-theory--reasoning) (22)
   - [Expressivity results](#expressivity-results) (6)
   - [Latent reasoning](#latent-reasoning) (16)
-- [⚙️ Efficiency & Training](#-efficiency--training) (59)
-  - [Training stability](#training-stability) (25)
+- [⚙️ Efficiency & Training](#-efficiency--training) (60)
+  - [Training stability](#training-stability) (26)
   - [Inference efficiency](#inference-efficiency) (34)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
@@ -430,7 +430,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (25)</b></summary>
+<summary><b>Training stability (26)</b></summary>
+
+- **[alifejon/looped-transformer](https://github.com/alifejon/looped-transformer)**  
+  alifejon · *GitHub* · 2026-12-06 · `💻 code / results`  
+  [[Code](https://github.com/alifejon/looped-transformer)] [[Model](https://huggingface.co/alifejon/kanana-1.5-2.1b-looped-ttc-v2)] ![GitHub stars](https://img.shields.io/github/stars/alifejon/looped-transformer?style=social)  
+  Converts standard Transformer LLMs (HyperCLOVAX-SEED-0.5B, kanana-1.5-2.1b) into looped transformers on Apple Silicon (MLX). Runs hypothesis tests, zero-shot and uptrained ablations, and six-benchmark comparisons. The looped TTC v2 models report mean scores of 54.46% to 55.25% (0.5B) and 64.02% to 66.36% (2.1B).
 
 - **[xupremix/looped-ablation](https://github.com/xupremix/looped-ablation)**  
   xupremix · *GitHub* · 2026-12-04 · `💻 code / results`  
