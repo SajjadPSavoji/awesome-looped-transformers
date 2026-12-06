@@ -1813,5 +1813,37 @@
     "repo": "A-Caner-Turer/looped-transformer-esp32s3",
     "summary": "Runs weight-shared looped transformers on an ESP32-S3 N16R8 microcontroller. Compares SRAM vs PSRAM placement, INT8/W4A8 quantization, Xtensa PIE SIMD tiling, early exit and TinyML baselines on four time-series and control benchmarks. In single-token streaming at d=96, the 1x6 looped model fits in SRAM and runs at 93.1 Hz, vs 49.2 Hz for a standard 6-layer model in PSRAM.",
     "added": "2026-12-05"
+  },
+  {
+    "id": "quantizing-looped-transformers",
+    "title": "llevadot11/quantizing-looped-transformers",
+    "authors": "llevadot11",
+    "date": "2026-12-05",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/llevadot11/quantizing-looped-transformers"
+    },
+    "repo": "llevadot11/quantizing-looped-transformers",
+    "summary": "Controlled CPU study of how post-training quantization error propagates in looped transformers on k-hop pointer chasing, using 12 models (51k–301k parameters, 4 architectures × 3 seeds). With 3-bit weights, accuracy on unseen k at T=12 is 63.6% (FP32: 97.4%). Per-loop activation calibration with 4-bit activations raises a random-depth looped model from 81.6% to 95.9%.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "sisyloop",
+    "title": "zzbcola/Sisyloop",
+    "authors": "zzbcola",
+    "date": "2026-12-03",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/zzbcola/Sisyloop"
+    },
+    "repo": "zzbcola/Sisyloop",
+    "summary": "Controlled study on 63.9M-parameter MiniMind that runs the middle 4 layers twice with shared weights. It compares this to an unshared 93.42M variant at equal compute on synthetic state-tracking and two-hop tasks. The looped model was no better than the baseline on bottleneck tasks. Gains from extra parameters appeared only on problems like the training data. One seed, development set only.",
+    "added": "2026-12-05"
   }
 ]
