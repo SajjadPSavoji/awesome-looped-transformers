@@ -1845,5 +1845,121 @@
     "repo": "zzbcola/Sisyloop",
     "summary": "Controlled study on 63.9M-parameter MiniMind that runs the middle 4 layers twice with shared weights. It compares this to an unshared 93.42M variant at equal compute on synthetic state-tracking and two-hop tasks. The looped model was no better than the baseline on bottleneck tasks. Gains from extra parameters appeared only on problems like the training data. One seed, development set only.",
     "added": "2026-12-05"
+  },
+  {
+    "id": "looped-moe-guide",
+    "title": "alfredplpl/looped-moe-guide",
+    "authors": "alfredplpl",
+    "date": "2026-12-03",
+    "venue": "GitHub",
+    "category": "mol",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/alfredplpl/looped-moe-guide",
+      "model": "https://huggingface.co/alfredplpl/meguru-cpu-1p54b-magpie",
+      "project": "https://huggingface.co/spaces/alfredplpl/meguru-cpu-demo"
+    },
+    "repo": "alfredplpl/looped-moe-guide",
+    "summary": "Japanese guide with a CPU walkthrough of a looped MoE: 8 independent layers with the middle 4 run twice, 42 experts per layer with top-2 routing. The released Meguru CPU model has 1,536,606,720 stored parameters and was trained on about 10B tokens.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "loop-infer",
+    "title": "floatingtrees/loop-infer",
+    "authors": "floatingtrees",
+    "date": "2026-09-23",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/floatingtrees/loop-infer"
+    },
+    "repo": "floatingtrees/loop-infer",
+    "summary": "A Nano-vLLM fork for looped transformers with per-token early exit, returning logprobs and per-token depth for RL. The README reports up to 2.5x faster offline inference than nano vLLM on Ouro-1.4B and about 1% overhead from early-exit bookkeeping.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "tala",
+    "title": "TALA: Token-Anchored Latent Attention — Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+    "authors": "ddshif",
+    "date": "2026-12-06",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "code": "https://github.com/ddshif/TALA",
+      "project": "https://ddshif.github.io/TALA/"
+    },
+    "repo": "ddshif/TALA",
+    "summary": "Shares a token-derived KV Base latent across all layers and recursions, plus compact stage-specific latents. In a 12-layer, four-recursion study, full-stack Base sharing lowers validation NLL from 2.982 to 2.941 and cuts KV storage by about 44% against layer-private Bases.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "reloop",
+    "title": "ReLoop: 2 Scalars (8 Bytes) Fix Deep Looped Transformers",
+    "authors": "yanghu819",
+    "date": "2026-11-21",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/yanghu819/ReLoop"
+    },
+    "repo": "yanghu819/ReLoop",
+    "summary": "A looped-transformer residual update with two learned scalars. On a 866M model with R=8, paired against a fixed-recursive baseline, validation loss falls from 2.55535 to 2.45869. At test depth r=32 it stays at 2.4894.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "open-loopify",
+    "title": "open-loopify",
+    "authors": "tongyao-zhu",
+    "date": "2026-10-07",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tongyao-zhu/open-loopify",
+      "model": "https://huggingface.co/tyzhu/open-loopify-Qwen3-4B"
+    },
+    "repo": "tongyao-zhu/open-loopify",
+    "summary": "Training, evaluation and export pipeline that loops a span of a pretrained model's layers, with a dense control. Qwen3-4B-Base with layers 13–21 looped 3x, mid-trained on 1.57B reasoning tokens, goes from 9.6 to 42.5 on AIME 2024.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "ash-activation-snapshot-halting",
+    "title": "ASH: Activation Snapshot Halting",
+    "authors": "itsflownium",
+    "date": "2026-12-02",
+    "venue": "GitHub",
+    "category": "dynamic-depth",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/itsflownium/ash"
+    },
+    "repo": "itsflownium/ash",
+    "summary": "Training-free per-token adaptive depth for looped transformers, with thresholds set by one-time calibration. It supports Inkling 2, Ouro and Huginn and checks equivalence against each model's own forward pass. Fixed-depth decode is 2.7–7.4x faster than the models' own generate() on an RTX PRO 6000.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "tempo-chess",
+    "title": "Tempo: a chess engine with no search",
+    "authors": "i1288",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "games",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/i1288/tempo"
+    },
+    "repo": "i1288/tempo",
+    "summary": "A 12.5M-parameter looped transformer that refines one internal state per tick and reads its move from it, with no tree search. Trained on 62M Lichess positions with Stockfish labels, it reaches 2228 ± 46 Elo vs Stockfish 19 (UCI_Elo, 8 ticks per move).",
+    "added": "2026-12-06"
   }
 ]

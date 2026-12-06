@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-117-blue)
+![Entries](https://img.shields.io/badge/entries-124-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,36 +16,36 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-06** · [TALA: Token-Anchored Latent Attention — Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://github.com/ddshif/TALA) (Inference efficiency)
+- **2026-12-06** · [alfredplpl/looped-moe-guide](https://github.com/alfredplpl/looped-moe-guide) (Mixture-of-loops and routing)
+- **2026-12-06** · [ASH: Activation Snapshot Halting](https://github.com/itsflownium/ash) (Dynamic depth and halting)
+- **2026-12-06** · [Tempo: a chess engine with no search](https://github.com/i1288/tempo) (Games and planning)
+- **2026-12-06** · [ReLoop: 2 Scalars (8 Bytes) Fix Deep Looped Transformers](https://github.com/yanghu819/ReLoop) (Training stability)
+- **2026-12-06** · [open-loopify](https://github.com/tongyao-zhu/open-loopify) (Training stability)
+- **2026-12-06** · [floatingtrees/loop-infer](https://github.com/floatingtrees/loop-infer) (Inference efficiency)
 - **2026-12-05** · [A-Caner-Turer/looped-transformer-esp32s3](https://github.com/A-Caner-Turer/looped-transformer-esp32s3) (Inference efficiency)
 - **2026-12-05** · [llevadot11/quantizing-looped-transformers](https://github.com/llevadot11/quantizing-looped-transformers) (Inference efficiency)
 - **2026-12-05** · [zzbcola/Sisyloop](https://github.com/zzbcola/Sisyloop) (Latent reasoning)
 - **2026-12-04** · [xupremix/looped-ablation](https://github.com/xupremix/looped-ablation) (Training stability)
 - **2026-12-04** · [Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation](https://github.com/vonronge/looped-memory-transformers) (Latent reasoning)
-- **2026-12-04** · [LoopedTransformer — CPU-first recurrent-depth AI](https://github.com/rsasaki0109/LoopedTransformer) (Inference efficiency)
-- **2026-12-04** · [iancuuandrei/birkhoff-inkling](https://github.com/iancuuandrei/birkhoff-inkling) (Training stability)
-- **2026-12-04** · [Looped transformers on mazes: train small, solve big by thinking longer](https://moerlemans.github.io/2026/12/04/looped-transformer-mazes.html) (Games and planning)
-- **2026-12-04** · [acidtib/bucle](https://github.com/acidtib/bucle) (Inference efficiency)
-- **2026-12-03** · [centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris) (Games and planning)
-- **2026-12-03** · [BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper) (Inference efficiency)
-- **2026-12-03** · [LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418) (Inference efficiency)
 
 ## Contents
 
-- [🔁 Architectures](#-architectures) (12)
-  - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (4)
-  - [Dynamic depth and halting](#dynamic-depth-and-halting) (8)
-- [🖼️ Beyond Language](#-beyond-language) (22)
+- [🔁 Architectures](#-architectures) (14)
+  - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (5)
+  - [Dynamic depth and halting](#dynamic-depth-and-halting) (9)
+- [🖼️ Beyond Language](#-beyond-language) (23)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (4)
   - [Vision and geometry](#vision-and-geometry) (13)
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
-  - [Games and planning](#games-and-planning) (2)
+  - [Games and planning](#games-and-planning) (3)
 - [📐 Theory & Reasoning](#-theory--reasoning) (22)
   - [Expressivity results](#expressivity-results) (6)
   - [Latent reasoning](#latent-reasoning) (16)
-- [⚙️ Efficiency & Training](#-efficiency--training) (55)
-  - [Training stability](#training-stability) (23)
-  - [Inference efficiency](#inference-efficiency) (32)
+- [⚙️ Efficiency & Training](#-efficiency--training) (59)
+  - [Training stability](#training-stability) (25)
+  - [Inference efficiency](#inference-efficiency) (34)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -60,7 +60,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="mixture-of-loops-and-routing"></a>
 
 <details>
-<summary><b>Mixture-of-loops and routing (4)</b></summary>
+<summary><b>Mixture-of-loops and routing (5)</b></summary>
+
+- **[alfredplpl/looped-moe-guide](https://github.com/alfredplpl/looped-moe-guide)**  
+  alfredplpl · *GitHub* · 2026-12-03 · `💻 code / results`  
+  [[Code](https://github.com/alfredplpl/looped-moe-guide)] [[Project](https://huggingface.co/spaces/alfredplpl/meguru-cpu-demo)] [[Model](https://huggingface.co/alfredplpl/meguru-cpu-1p54b-magpie)] ![GitHub stars](https://img.shields.io/github/stars/alfredplpl/looped-moe-guide?style=social)  
+  Japanese guide with a CPU walkthrough of a looped MoE: 8 independent layers with the middle 4 run twice, 42 experts per layer with top-2 routing. The released Meguru CPU model has 1,536,606,720 stored parameters and was trained on about 10B tokens.
 
 - **[What Survives a Loop? A Shared Decision Model for Encoders and Decoders](https://arxiv.org/abs/2611.40948)**  
   Yixin Peng, Stefan Decker · *Preprint* · 2026-11-30 · `📝 preprint`  
@@ -87,7 +92,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="dynamic-depth-and-halting"></a>
 
 <details>
-<summary><b>Dynamic depth and halting (8)</b></summary>
+<summary><b>Dynamic depth and halting (9)</b></summary>
+
+- **[ASH: Activation Snapshot Halting](https://github.com/itsflownium/ash)**  
+  itsflownium · *GitHub* · 2026-12-02 · `💻 code / results`  
+  [[Code](https://github.com/itsflownium/ash)] ![GitHub stars](https://img.shields.io/github/stars/itsflownium/ash?style=social)  
+  Training-free per-token adaptive depth for looped transformers, with thresholds set by one-time calibration. It supports Inkling 2, Ouro and Huginn and checks equivalence against each model's own forward pass. Fixed-depth decode is 2.7–7.4x faster than the models' own generate() on an RTX PRO 6000.
 
 - **[Gated Loops](https://github.com/123123213weqw/gated-loops)**  
   123123213weqw · *GitHub* · 2026-11-29 · `💻 code / results`  
@@ -266,12 +276,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="games-and-planning"></a>
 
 <details>
-<summary><b>Games and planning (2)</b></summary>
+<summary><b>Games and planning (3)</b></summary>
 
 - **[centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris)**  
   centillex-labs · *GitHub* · 2026-12-03 · `💻 code / results`  
   [[Code](https://github.com/centillex-labs/looped-tetris)] ![GitHub stars](https://img.shields.io/github/stars/centillex-labs/looped-tetris?style=social)  
   A ~500K-parameter looped transformer (1 prelude block, 2 shared core blocks looped K times, 1 coda block) trained to play 10×20 Tetris. A low-rank inter-loop gate lets it run more loops at test time than in training. Tools compare loop counts on matched 7-bag sequences by lines cleared, survival, regret and latency. The README reports no results.
+
+- **[Tempo: a chess engine with no search](https://github.com/i1288/tempo)**  
+  i1288 · *GitHub* · 2026-11-29 · `💻 code / results`  
+  [[Code](https://github.com/i1288/tempo)] ![GitHub stars](https://img.shields.io/github/stars/i1288/tempo?style=social)  
+  A 12.5M-parameter looped transformer that refines one internal state per tick and reads its move from it, with no tree search. Trained on 62M Lichess positions with Stockfish labels, it reaches 2228 ± 46 Elo vs Stockfish 19 (UCI_Elo, 8 ticks per move).
 
 - **[Looped transformers on mazes: train small, solve big by thinking longer](https://moerlemans.github.io/2026/12/04/looped-transformer-mazes.html)**  
   moerlemans · *GitHub* · 2026-11-27 · `💻 code / results`  
@@ -415,7 +430,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (23)</b></summary>
+<summary><b>Training stability (25)</b></summary>
 
 - **[xupremix/looped-ablation](https://github.com/xupremix/looped-ablation)**  
   xupremix · *GitHub* · 2026-12-04 · `💻 code / results`  
@@ -456,6 +471,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   Konstantin Kolokolov · *Preprint* · 2026-11-22 · `💻 code / results`  
   [[Paper](https://arxiv.org/abs/2611.29704)] ![GitHub stars](https://img.shields.io/github/stars/kvoyager/gatedloop-transformer?style=social)  
   Controlled ladder of 46M-110M models on 2B tokens with learned residual gates and three loop-count schedules. Sampling R from {2,3,4} gives 2.909 nats against 2.951 for a parameter-matched plain model, and degrades by 0.038 nats when run at twice its trained depth.
+
+- **[ReLoop: 2 Scalars (8 Bytes) Fix Deep Looped Transformers](https://github.com/yanghu819/ReLoop)**  
+  yanghu819 · *GitHub* · 2026-11-21 · `💻 code / results`  
+  [[Code](https://github.com/yanghu819/ReLoop)] ![GitHub stars](https://img.shields.io/github/stars/yanghu819/ReLoop?style=social)  
+  A looped-transformer residual update with two learned scalars. On a 866M model with R=8, paired against a fixed-recursive baseline, validation loss falls from 2.55535 to 2.45869. At test depth r=32 it stays at 2.4894.
 
 - **[Rectified Looped Transformer](https://arxiv.org/abs/2611.16265)**  
   Musheng Li, Jiawei Zhang, Ziyuan Liu, Yuantao Gu · *Preprint* · 2026-11-12 · `📝 preprint`  
@@ -522,6 +542,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   [[Paper](https://arxiv.org/abs/2610.11570)] [[Code](https://github.com/pixeli99/InfiLoop)] ![GitHub stars](https://img.shields.io/github/stars/pixeli99/InfiLoop?style=social)  
   InfiLoop is a loop-native residual connection combining content-based weighting with learned temporal decay and an exact streaming recurrence with constant memory. A 7M-parameter model reaches 97.9% exact accuracy on Sudoku-Extreme and 13.6% pass@2 on ARC-AGI-2, improving beyond 20,000 effective steps on Sudoku-Extreme.
 
+- **[open-loopify](https://github.com/tongyao-zhu/open-loopify)**  
+  tongyao-zhu · *GitHub* · 2026-10-07 · `💻 code / results`  
+  [[Code](https://github.com/tongyao-zhu/open-loopify)] [[Model](https://huggingface.co/tyzhu/open-loopify-Qwen3-4B)] ![GitHub stars](https://img.shields.io/github/stars/tongyao-zhu/open-loopify?style=social)  
+  Training, evaluation and export pipeline that loops a span of a pretrained model's layers, with a dense control. Qwen3-4B-Base with layers 13–21 looped 3x, mid-trained on 1.57B reasoning tokens, goes from 9.6 to 42.5 on AIME 2024.
+
 - **[Gated Recurrent Transformers: Expressive Depth through Recurrent Modulation](https://arxiv.org/abs/2608.15062)**  
   Amr Hegazy, Amr Alanwar, Mostafa Elhoushi · *Preprint* · 2026-08-15 · `💻 code / results`  
   [[Paper](https://arxiv.org/abs/2608.15062)] [[Code](https://github.com/Amr-Hegazy1/gated-recurrent-transformer)] ![GitHub stars](https://img.shields.io/github/stars/Amr-Hegazy1/gated-recurrent-transformer?style=social)  
@@ -537,7 +562,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (32)</b></summary>
+<summary><b>Inference efficiency (34)</b></summary>
+
+- **[TALA: Token-Anchored Latent Attention — Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://github.com/ddshif/TALA)**  
+  ddshif · *Preprint* · 2026-12-06 · `📝 preprint`  
+  [[Code](https://github.com/ddshif/TALA)] [[Project](https://ddshif.github.io/TALA/)] ![GitHub stars](https://img.shields.io/github/stars/ddshif/TALA?style=social)  
+  Shares a token-derived KV Base latent across all layers and recursions, plus compact stage-specific latents. In a 12-layer, four-recursion study, full-stack Base sharing lowers validation NLL from 2.982 to 2.941 and cuts KV storage by about 44% against layer-private Bases.
 
 - **[A-Caner-Turer/looped-transformer-esp32s3](https://github.com/A-Caner-Turer/looped-transformer-esp32s3)**  
   A-Caner-Turer · *GitHub* · 2026-12-05 · `💻 code / results`  
@@ -678,6 +708,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   Ke Wan, Chen Chen · *Preprint* · 2026-09-23 · `💻 code / results`  
   [[Paper](https://arxiv.org/abs/2609.27373)] [[Code](https://github.com/tbn5pj/WISE_code)] ![GitHub stars](https://img.shields.io/github/stars/tbn5pj/WISE_code?style=social)  
   Finds attention routing stabilizes earlier than representations across recurrent depth. WISE, training-free, discovers a block-structured working set with global attention early and reuses it later. At 64K context the implementation achieves up to a 6.46x decode throughput improvement under GPU memory pressure.
+
+- **[floatingtrees/loop-infer](https://github.com/floatingtrees/loop-infer)**  
+  floatingtrees · *GitHub* · 2026-09-23 · `💻 code / results`  
+  [[Code](https://github.com/floatingtrees/loop-infer)] ![GitHub stars](https://img.shields.io/github/stars/floatingtrees/loop-infer?style=social)  
+  A Nano-vLLM fork for looped transformers with per-token early exit, returning logprobs and per-token depth for RL. The README reports up to 2.5x faster offline inference than nano vLLM on Ouro-1.4B and about 1% overhead from early-exit bookkeeping.
 
 - **[Superone77/FlashLoop](https://arxiv.org/abs/2609.29812)**  
   Superone77 · *GitHub* · 2026-09-22 · `💻 code / results`  
