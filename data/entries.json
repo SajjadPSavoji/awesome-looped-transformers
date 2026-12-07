@@ -1978,5 +1978,37 @@
     "repo": "alifejon/looped-transformer",
     "summary": "Converts standard Transformer LLMs (HyperCLOVAX-SEED-0.5B, kanana-1.5-2.1b) into looped transformers on Apple Silicon (MLX). Runs hypothesis tests, zero-shot and uptrained ablations, and six-benchmark comparisons. The looped TTC v2 models report mean scores of 54.46% to 55.25% (0.5B) and 64.02% to 66.36% (2.1B).",
     "added": "2026-12-06"
+  },
+  {
+    "id": "ced-loop",
+    "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+    "authors": "Xinyu Nan, Zinan Wang, He Huang, Zhiyuan Lin, et al.",
+    "org": "ZTE Corporation",
+    "date": "2026-12-04",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07005"
+    },
+    "summary": "Combines a Causal Encoder-Decoder with decoder blocks executed r times in place, using per-step normalizations, residual scalers, a loop embedding and one global KV projection. Distinct decoder parameters fall roughly r-fold at equal logical depth and per-token FLOPs; authors report no noticeable degradation in quality or convergence.",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "looped-probes",
+    "title": "Lkumar209/looped-probes",
+    "authors": "Lkumar209",
+    "date": "2026-12-07",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Lkumar209/looped-probes"
+    },
+    "repo": "Lkumar209/looped-probes",
+    "summary": "Tests deception probes on Inkling 2 Mini, with Qwen3-8B as non-looped control. RepE-trained probes transferred to roleplaying at the 31st–74th percentile of a random-direction null on Inkling, versus 97th–100th on Qwen. The author states this is a model difference, not yet a looping effect.",
+    "added": "2026-12-07"
   }
 ]

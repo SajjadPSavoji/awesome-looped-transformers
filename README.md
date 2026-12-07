@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-125-blue)
+![Entries](https://img.shields.io/badge/entries-127-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-07** · [Lkumar209/looped-probes](https://github.com/Lkumar209/looped-probes) (Latent reasoning)
+- **2026-12-07** · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005) (Inference efficiency)
 - **2026-12-06** · [TALA: Token-Anchored Latent Attention — Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://github.com/ddshif/TALA) (Inference efficiency)
 - **2026-12-06** · [alifejon/looped-transformer](https://github.com/alifejon/looped-transformer) (Training stability)
 - **2026-12-06** · [alfredplpl/looped-moe-guide](https://github.com/alfredplpl/looped-moe-guide) (Mixture-of-loops and routing)
@@ -26,8 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-06** · [floatingtrees/loop-infer](https://github.com/floatingtrees/loop-infer) (Inference efficiency)
 - **2026-12-05** · [A-Caner-Turer/looped-transformer-esp32s3](https://github.com/A-Caner-Turer/looped-transformer-esp32s3) (Inference efficiency)
 - **2026-12-05** · [llevadot11/quantizing-looped-transformers](https://github.com/llevadot11/quantizing-looped-transformers) (Inference efficiency)
-- **2026-12-05** · [zzbcola/Sisyloop](https://github.com/zzbcola/Sisyloop) (Latent reasoning)
-- **2026-12-04** · [xupremix/looped-ablation](https://github.com/xupremix/looped-ablation) (Training stability)
 
 ## Contents
 
@@ -40,12 +40,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
   - [Games and planning](#games-and-planning) (3)
-- [📐 Theory & Reasoning](#-theory--reasoning) (22)
+- [📐 Theory & Reasoning](#-theory--reasoning) (23)
   - [Expressivity results](#expressivity-results) (6)
-  - [Latent reasoning](#latent-reasoning) (16)
-- [⚙️ Efficiency & Training](#-efficiency--training) (60)
+  - [Latent reasoning](#latent-reasoning) (17)
+- [⚙️ Efficiency & Training](#-efficiency--training) (61)
   - [Training stability](#training-stability) (26)
-  - [Inference efficiency](#inference-efficiency) (34)
+  - [Inference efficiency](#inference-efficiency) (35)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -339,7 +339,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (16)</b></summary>
+<summary><b>Latent reasoning (17)</b></summary>
+
+- **[Lkumar209/looped-probes](https://github.com/Lkumar209/looped-probes)**  
+  Lkumar209 · *GitHub* · 2026-12-07 · `💻 code / results`  
+  [[Code](https://github.com/Lkumar209/looped-probes)] ![GitHub stars](https://img.shields.io/github/stars/Lkumar209/looped-probes?style=social)  
+  Tests deception probes on Inkling 2 Mini, with Qwen3-8B as non-looped control. RepE-trained probes transferred to roleplaying at the 31st–74th percentile of a random-direction null on Inkling, versus 97th–100th on Qwen. The author states this is a model difference, not yet a looping effect.
 
 - **[Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation](https://github.com/vonronge/looped-memory-transformers)**  
   Frederick von Rönge · *GitHub* · 2026-12-04 · `💻 code / results`  
@@ -567,7 +572,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (34)</b></summary>
+<summary><b>Inference efficiency (35)</b></summary>
 
 - **[TALA: Token-Anchored Latent Attention — Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://github.com/ddshif/TALA)**  
   ddshif · *Preprint* · 2026-12-06 · `📝 preprint`  
@@ -588,6 +593,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   rsasaki0109 · *GitHub* · 2026-12-04 · `💻 code / results`  
   [[Code](https://github.com/rsasaki0109/LoopedTransformer)] ![GitHub stars](https://img.shields.io/github/stars/rsasaki0109/LoopedTransformer?style=social)  
   A CPU-only platform that compares looped and non-looped transformers at up to 1.6M parameters and reports cost next to accuracy. On addition, 1 layer × 8 loops beats 1 layer (1.00 vs 0.66). Random-depth training with confidence halting reaches 99.5% using 3.4 loops instead of 8. Per-loop checkpointing cuts training memory by 60%. No model learned parity or pointer chasing.
+
+- **[CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005)**  
+  ZTE Corporation · *Preprint* · 2026-12-04 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.07005)]  
+  Combines a Causal Encoder-Decoder with decoder blocks executed r times in place, using per-step normalizations, residual scalers, a loop embedding and one global KV projection. Distinct decoder parameters fall roughly r-fold at equal logical depth and per-token FLOPs; authors report no noticeable degradation in quality or convergence.
 
 - **[BrogliElettorali/Looper](https://github.com/BrogliElettorali/Looper)**  
   BrogliElettorali · *GitHub* · 2026-12-03 · `💻 code / results`  
