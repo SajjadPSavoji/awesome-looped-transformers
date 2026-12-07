@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-127-blue)
+![Entries](https://img.shields.io/badge/entries-128-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 ## 🔥 Recently Added
 
 - **2026-12-07** · [Lkumar209/looped-probes](https://github.com/Lkumar209/looped-probes) (Latent reasoning)
+- **2026-12-07** · [divagr18/hidden-reasoning-loops](https://github.com/divagr18/hidden-reasoning-loops) (Latent reasoning)
 - **2026-12-07** · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005) (Inference efficiency)
 - **2026-12-06** · [TALA: Token-Anchored Latent Attention — Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://github.com/ddshif/TALA) (Inference efficiency)
 - **2026-12-06** · [alifejon/looped-transformer](https://github.com/alifejon/looped-transformer) (Training stability)
@@ -27,7 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-06** · [open-loopify](https://github.com/tongyao-zhu/open-loopify) (Training stability)
 - **2026-12-06** · [floatingtrees/loop-infer](https://github.com/floatingtrees/loop-infer) (Inference efficiency)
 - **2026-12-05** · [A-Caner-Turer/looped-transformer-esp32s3](https://github.com/A-Caner-Turer/looped-transformer-esp32s3) (Inference efficiency)
-- **2026-12-05** · [llevadot11/quantizing-looped-transformers](https://github.com/llevadot11/quantizing-looped-transformers) (Inference efficiency)
 
 ## Contents
 
@@ -40,9 +40,9 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
   - [Games and planning](#games-and-planning) (3)
-- [📐 Theory & Reasoning](#-theory--reasoning) (23)
+- [📐 Theory & Reasoning](#-theory--reasoning) (24)
   - [Expressivity results](#expressivity-results) (6)
-  - [Latent reasoning](#latent-reasoning) (17)
+  - [Latent reasoning](#latent-reasoning) (18)
 - [⚙️ Efficiency & Training](#-efficiency--training) (61)
   - [Training stability](#training-stability) (26)
   - [Inference efficiency](#inference-efficiency) (35)
@@ -339,12 +339,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (17)</b></summary>
+<summary><b>Latent reasoning (18)</b></summary>
 
 - **[Lkumar209/looped-probes](https://github.com/Lkumar209/looped-probes)**  
   Lkumar209 · *GitHub* · 2026-12-07 · `💻 code / results`  
   [[Code](https://github.com/Lkumar209/looped-probes)] ![GitHub stars](https://img.shields.io/github/stars/Lkumar209/looped-probes?style=social)  
   Tests deception probes on Inkling 2 Mini, with Qwen3-8B as non-looped control. RepE-trained probes transferred to roleplaying at the 31st–74th percentile of a random-direction null on Inkling, versus 97th–100th on Qwen. The author states this is a model difference, not yet a looping effect.
+
+- **[divagr18/hidden-reasoning-loops](https://github.com/divagr18/hidden-reasoning-loops)**  
+  divagr18 · *GitHub* · 2026-12-07 · `💻 code / results`  
+  [[Code](https://github.com/divagr18/hidden-reasoning-loops)] ![GitHub stars](https://img.shields.io/github/stars/divagr18/hidden-reasoning-loops?style=social)  
+  Tests whether TML-d24-varloop-research, which loops its middle 12 layers, can reason without written steps on word-chain following. After answer-only training on ≤8 hops (5 seeds), 24-hop accuracy is 0.22 with 1 pass and 0.97 with 5 (chance 0.25). Examines implications for chain-of-thought monitoring.
 
 - **[Persistent Cross-Session Memory in Looped Transformers: Offline Sleep Consolidation, Kanerva Sparsity, and Shortcut-Free Evaluation](https://github.com/vonronge/looped-memory-transformers)**  
   Frederick von Rönge · *GitHub* · 2026-12-04 · `💻 code / results`  

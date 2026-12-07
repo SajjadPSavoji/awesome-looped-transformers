@@ -2010,5 +2010,21 @@
     "repo": "Lkumar209/looped-probes",
     "summary": "Tests deception probes on Inkling 2 Mini, with Qwen3-8B as non-looped control. RepE-trained probes transferred to roleplaying at the 31st–74th percentile of a random-direction null on Inkling, versus 97th–100th on Qwen. The author states this is a model difference, not yet a looping effect.",
     "added": "2026-12-07"
+  },
+  {
+    "id": "hidden-reasoning-loops",
+    "title": "divagr18/hidden-reasoning-loops",
+    "authors": "divagr18",
+    "date": "2026-12-07",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/divagr18/hidden-reasoning-loops"
+    },
+    "repo": "divagr18/hidden-reasoning-loops",
+    "summary": "Tests whether TML-d24-varloop-research, which loops its middle 12 layers, can reason without written steps on word-chain following. After answer-only training on ≤8 hops (5 seeds), 24-hop accuracy is 0.22 with 1 pass and 0.97 with 5 (chance 0.25). Examines implications for chain-of-thought monitoring.",
+    "added": "2026-12-07"
   }
 ]
