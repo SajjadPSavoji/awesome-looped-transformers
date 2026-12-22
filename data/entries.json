@@ -303,10 +303,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2611.16265"
+      "paper": "https://arxiv.org/abs/2611.16265",
+      "code": "https://github.com/Liusuthu/Rectified-Looped-Transformer"
     },
     "summary": "Forms each loop's next input by linearly interpolating between the current state and its prediction, inspired by flow-based modeling, with no extra parameters. Proves bounded state magnitudes and reduced worst-case perturbation amplification; achieves lower perplexity than a standard looped Transformer at matched training and inference depths.",
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "repo": "Liusuthu/Rectified-Looped-Transformer"
   },
   {
     "id": "loopmr",

@@ -494,7 +494,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 - **[Rectified Looped Transformer](https://arxiv.org/abs/2611.16265)**  
   Musheng Li, Jiawei Zhang, Ziyuan Liu, Yuantao Gu · *Preprint* · 2026-11-12 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.16265)]  
+  [[Paper](https://arxiv.org/abs/2611.16265)] [[Code](https://github.com/Liusuthu/Rectified-Looped-Transformer)] ![GitHub stars](https://img.shields.io/github/stars/Liusuthu/Rectified-Looped-Transformer?style=social)  
   Forms each loop's next input by linearly interpolating between the current state and its prediction, inspired by flow-based modeling, with no extra parameters. Proves bounded state magnitudes and reduced worst-case perturbation amplification; achieves lower perplexity than a standard looped Transformer at matched training and inference depths.
 
 - **[Loopback Transformer: Towards a Unified View of Residual Looped Transformers](https://arxiv.org/abs/2611.07226)**  
