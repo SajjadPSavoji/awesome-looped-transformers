@@ -2028,5 +2028,282 @@
     "repo": "divagr18/hidden-reasoning-loops",
     "summary": "Tests whether TML-d24-varloop-research, which loops its middle 12 layers, can reason without written steps on word-chain following. After answer-only training on ≤8 hops (5 seeds), 24-hop accuracy is 0.22 with 1 pass and 0.97 with 5 (chance 0.25). Examines implications for chain-of-thought monitoring.",
     "added": "2026-12-07"
+  },
+  {
+    "id": "u-loop",
+    "title": "U-Loop: Rethinking Recurrent Computation in Looped Transformers",
+    "authors": "Yanzuo Jiang, Tonghan Wang",
+    "date": "2026-12-25",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41726"
+    },
+    "summary": "Training-free looped architecture where recurrent spans contract and expand across iterations with a shared terminal layer. Entropy-Aware Recurrent Scheduling ranks schedules offline. On four frozen models and nine benchmarks it has the highest average accuracy per model, e.g. +6.64 pp HotpotQA on Qwen3-1.7B and +4.60 pp MATH-500 on Llama-3.2-3B.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "looped-transformers-hands-on",
+    "title": "Deep-AI-Alliance-DAA/Looped-Transformers-Hands-On",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "surveys",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Deep-AI-Alliance-DAA/Looped-Transformers-Hands-On"
+    },
+    "repo": "Deep-AI-Alliance-DAA/Looped-Transformers-Hands-On",
+    "summary": "Tutorial on looped transformers with code. Trains a tiny looped model in PyTorch and MLX (each run under half a minute), then runs Inkling at 1 to 5 passes on an RTX 5090, L20, GB10 and a Mac. Available in English and three Chinese variants.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "looped-qwen4-4spark",
+    "title": "joshhu/looped-qwen4-4spark",
+    "date": "2026-12-06",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/joshhu/looped-qwen4-4spark",
+      "model": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B"
+    },
+    "repo": "joshhu/looped-qwen4-4spark",
+    "summary": "Guide and scripts to retrofit Qwen4-35B-A3B-FP8 into a Looped Transformer on four DGX Spark machines, reproducing Looped-Qwen4-35B-A3B. Original weights stay frozen; about 26M new parameters (under 0.1%) are trained. Covers self-distillation, anchors, training, evaluation and vLLM deployment. Training was still in progress.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "loopvim",
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "vision-geometry",
+    "kind": "paper",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11715",
+      "code": "https://github.com/Inception3D/LoopViM"
+    },
+    "repo": "Inception3D/LoopViM",
+    "summary": "Looped visual memory transformer for recurrent visual reasoning. A compact working memory initialized from sampled input features persists across iterations and is updated jointly with dense features. At each iteration it gathers evidence from the dense context and redistributes it, avoiding full attention cost linear in recurrent depth.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "loopmax",
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11533",
+      "code": "https://github.com/haiquanlu/LoopMax"
+    },
+    "repo": "haiquanlu/LoopMax",
+    "summary": "Speculative decoding framework for looped transformers, which have higher decoding latency than standard transformers of similar size. Addresses draft-target mismatches that shorten the accepted prefix and limit speedups when the draft is verified against the full-depth target.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "loophr",
+    "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "diffusion",
+    "kind": "paper",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.09152",
+      "code": "https://github.com/YeyingLab/LoopHR"
+    },
+    "repo": "YeyingLab/LoopHR",
+    "summary": "Training-free high-resolution text-to-image generation that allocates loop depth by image content instead of giving a clear sky and dense texture the same network depth. Targets layout inconsistency of window fusion and the quadratic attention of full-canvas inference.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "looptransx",
+    "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08874"
+    },
+    "summary": "System for lossless acceleration of looped transformer decoding on mobile NPUs. Targets sequential dependencies between draft tokens that limit NPU parallelism, and the extra KV cache access cost of running different loop depths in a single NPU call.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "memory-based-steering-looped-reasoning",
+    "title": "Unleashing the Intuition Potential of Looped Reasoning Models with Memory-Based Steering",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08401"
+    },
+    "summary": "Introduces the push, a training-free, label-free, memory-based steering method for looped reasoning models. It moves each attempt away from its recent answers to repair failed attempts. Motivated by escape theory of open dynamical systems, in a latent space of more than 10^4 dimensions.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "depth-is-not-enough",
+    "title": "Depth Is Not Enough: Compositional Generalization in Looped Transformers",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "expressivity",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12889"
+    },
+    "summary": "Studies which tasks looped transformers generalize to compositionally. Introduces a task ladder from prefix scans to serialized arithmetic trees that increases the difficulty of syntax inference (locating operands) and syntax execution (computing with them) for DAG-structured computations.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "expressivity-frozen-kv-looped",
+    "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "expressivity",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12433"
+    },
+    "summary": "Compares standard looped transformers with frozen-KV looped transformers, which cache keys and values once. Shows their expressivity boundary depends on parallel cross-loop context updates. Standard looping matches any unshared transformer of the same depth.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "loopdistill",
+    "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "training",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12385"
+    },
+    "summary": "Knowledge distillation for looped language models that accounts for recurrent computation. Readouts at different recurrent depths produce reasoning trajectories of different lengths, so a single teacher trajectory gives uneven supervision across loops. The method is student-aware.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "loopchem",
+    "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "science-molecules",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14519"
+    },
+    "summary": "Parameter-efficient looped transformer for de novo SMILES generation, evaluated on QM9, ZINC250k, ChEMBL and COCONUT. Combines continuous step-positional injection, layer-normalization re-centering and an auxiliary objective against alignment drift and derivation-state decay across loops.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "dynamic-width-looped-block",
+    "title": "Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14915"
+    },
+    "summary": "Proposes the Dynamic-Width Looped Block, which evolves K isolated parallel hypothesis slots under shared weights as a third axis of test-time compute. Slots are coordinated through a cross-slot attention workspace, and per-variable predictions are collapsed locally via Sparsemax.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "mixloop",
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15467"
+    },
+    "summary": "Serves looped language models at mixed recurrence depths, using the accuracy-latency trade-off of varying depth to fit requests with different compute budgets. Combines model-side quality improvements at target depths with system-side loop-level scheduling.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "loopdas",
+    "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15005"
+    },
+    "summary": "Training-free activation sparsity for looped language models. Selects input channels per projection while exploiting the projection weights shared across adjacent loop steps, unlike prior methods that select channels independently at each step. Aims to reduce decoding latency from repeated passes.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "loopexit",
+    "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+    "date": "2026-12-20",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17080"
+    },
+    "summary": "Cuts prefill compute and persistent KV nearly in half for looped transformers without rewriting the Prelude-Core-Coda backbone or adding parameters. Addresses time to first token inflated by running every prompt token through all R rounds, and per-round KV caches limiting concurrency.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "thinking-is-talking",
+    "title": "Thinking is Talking: Looped Transformers Natively Support Latent Communication",
+    "date": "2026-12-19",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16395"
+    },
+    "summary": "Introduces Native Latent Communication, which repurposes the recurrent computation interface of looped transformers for direct state exchange between model instances without extra training, alignment or text generation, since a module's output can be consumed by another instance of the same module.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "when-do-two-hops-suffice",
+    "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15632"
+    },
+    "summary": "Weight-shared looped transformers trained with shallow (at most 2-hop) supervision collapse past the training horizon. Causal interventions trace this to a representation-interface failure: hidden representations drift across loops even when single-step states decode to the right tokens.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "awesome-efficient-looped-transformers",
+    "title": "haiquanlu/awesome-efficient-looped-transformers",
+    "date": "2026-12-18",
+    "venue": "GitHub",
+    "category": "surveys",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/haiquanlu/awesome-efficient-looped-transformers"
+    },
+    "repo": "haiquanlu/awesome-efficient-looped-transformers",
+    "summary": "Reading list on making looped transformers cheap to train, store and run. Lists 330 papers, 140 with public code, grouped by topic including adaptive depth, KV cache, speculative decoding, efficient training and retrofitting pretrained models.",
+    "added": "2026-12-28"
   }
 ]
