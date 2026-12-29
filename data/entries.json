@@ -2385,5 +2385,21 @@
     "repo": "smart-pigsy/circuit-reuse-looped-lm",
     "summary": "Code and results for a study across 37 models and 143 operators of whether a Transformer can reuse an intermediate result within one forward pass. On frozen Nanbeige Base v2, a shared rank-16 Relay (196,608 parameters) raises four-pass ALAL accuracy from 10.0% to 80.8%.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "looped-transformer-vs-reg-transformer",
+    "title": "GaneshKar1/looped-transformer-vs-reg-transformer",
+    "authors": "GaneshKar1",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer"
+    },
+    "repo": "GaneshKar1/looped-transformer-vs-reg-transformer",
+    "summary": "Tests whether a 4-layer transformer looped 3 times can use extra test-time loops on variable-chain tracing, with training on 1-8 hops and testing on 1-16. With 6 test loops, loop4x3 reaches 0.81 accuracy at 16 hops, against 0.13 for dense12. A random-loop, input-injection variant saturates earlier. Single seed.",
+    "added": "2026-12-29"
   }
 ]

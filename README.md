@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-152-blue)
+![Entries](https://img.shields.io/badge/entries-153-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 ## 🔥 Recently Added
 
 - **2026-12-29** · [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm) (Latent reasoning)
+- **2026-12-29** · [GaneshKar1/looped-transformer-vs-reg-transformer](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer) (Latent reasoning)
 - **2026-12-29** · [GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](https://arxiv.org/abs/2612.44595) (Games and planning)
 - **2026-12-29** · [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) (Training stability)
 - **2026-12-29** · [The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807) (Latent reasoning)
@@ -27,7 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-28** · [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467) (Inference efficiency)
 - **2026-12-28** · [When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers](https://arxiv.org/abs/2612.15632) (Latent reasoning)
 - **2026-12-28** · [haiquanlu/awesome-efficient-looped-transformers](https://github.com/haiquanlu/awesome-efficient-looped-transformers) (Surveys and Reading Lists)
-- **2026-12-28** · [Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction](https://arxiv.org/abs/2612.14915) (Latent reasoning)
 
 ## Contents
 
@@ -41,9 +41,9 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [Robotics and policies](#robotics-and-policies) (2)
   - [Games and planning](#games-and-planning) (4)
   - [Molecules and science](#molecules-and-science) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (32)
+- [📐 Theory & Reasoning](#-theory--reasoning) (33)
   - [Expressivity results](#expressivity-results) (8)
-  - [Latent reasoning](#latent-reasoning) (24)
+  - [Latent reasoning](#latent-reasoning) (25)
 - [⚙️ Efficiency & Training](#-efficiency--training) (71)
   - [Training stability](#training-stability) (30)
   - [Inference efficiency](#inference-efficiency) (41)
@@ -378,12 +378,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (24)</b></summary>
+<summary><b>Latent reasoning (25)</b></summary>
 
 - **[From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm)**  
   Shanghai Artificial Intelligence Laboratory · *GitHub* · 2026-12-29 · `💻 code / results`  
   [[Code](https://github.com/smart-pigsy/circuit-reuse-looped-lm)] ![GitHub stars](https://img.shields.io/github/stars/smart-pigsy/circuit-reuse-looped-lm?style=social)  
   Code and results for a study across 37 models and 143 operators of whether a Transformer can reuse an intermediate result within one forward pass. On frozen Nanbeige Base v2, a shared rank-16 Relay (196,608 parameters) raises four-pass ALAL accuracy from 10.0% to 80.8%.
+
+- **[GaneshKar1/looped-transformer-vs-reg-transformer](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer)**  
+  GaneshKar1 · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer)] ![GitHub stars](https://img.shields.io/github/stars/GaneshKar1/looped-transformer-vs-reg-transformer?style=social)  
+  Tests whether a 4-layer transformer looped 3 times can use extra test-time loops on variable-chain tracing, with training on 1-8 hops and testing on 1-16. With 6 test loops, loop4x3 reaches 0.81 accuracy at 16 hops, against 0.13 for dense12. A random-loop, input-injection variant saturates earlier. Single seed.
 
 - **[The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807)**  
   Jiaheng Chen · *Preprint* · 2026-12-27 · `📝 preprint`  
