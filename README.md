@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-147-blue)
+![Entries](https://img.shields.io/badge/entries-152-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-29** · [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm) (Latent reasoning)
+- **2026-12-29** · [GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](https://arxiv.org/abs/2612.44595) (Games and planning)
+- **2026-12-29** · [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) (Training stability)
+- **2026-12-29** · [The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807) (Latent reasoning)
+- **2026-12-29** · [me-daniel/Schleife](https://github.com/me-daniel/Schleife) (Training stability)
 - **2026-12-28** · [U-Loop: Rethinking Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.41726) (Inference efficiency)
 - **2026-12-28** · [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080) (Inference efficiency)
 - **2026-12-28** · [Thinking is Talking: Looped Transformers Natively Support Latent Communication](https://arxiv.org/abs/2612.16395) (Latent reasoning)
@@ -23,29 +28,24 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-28** · [When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers](https://arxiv.org/abs/2612.15632) (Latent reasoning)
 - **2026-12-28** · [haiquanlu/awesome-efficient-looped-transformers](https://github.com/haiquanlu/awesome-efficient-looped-transformers) (Surveys and Reading Lists)
 - **2026-12-28** · [Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction](https://arxiv.org/abs/2612.14915) (Latent reasoning)
-- **2026-12-28** · [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](https://arxiv.org/abs/2612.15005) (Inference efficiency)
-- **2026-12-28** · [LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation](https://arxiv.org/abs/2612.14519) (Molecules and science)
-- **2026-12-28** · [Depth Is Not Enough: Compositional Generalization in Looped Transformers](https://arxiv.org/abs/2612.12889) (Expressivity results)
-- **2026-12-28** · [Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers](https://arxiv.org/abs/2612.12433) (Expressivity results)
-- **2026-12-28** · [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385) (Training stability)
 
 ## Contents
 
 - [🔁 Architectures](#-architectures) (14)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (5)
   - [Dynamic depth and halting](#dynamic-depth-and-halting) (9)
-- [🖼️ Beyond Language](#-beyond-language) (26)
+- [🖼️ Beyond Language](#-beyond-language) (27)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (5)
   - [Vision and geometry](#vision-and-geometry) (14)
   - [World models](#world-models) (1)
   - [Robotics and policies](#robotics-and-policies) (2)
-  - [Games and planning](#games-and-planning) (3)
+  - [Games and planning](#games-and-planning) (4)
   - [Molecules and science](#molecules-and-science) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (30)
+- [📐 Theory & Reasoning](#-theory--reasoning) (32)
   - [Expressivity results](#expressivity-results) (8)
-  - [Latent reasoning](#latent-reasoning) (22)
-- [⚙️ Efficiency & Training](#-efficiency--training) (69)
-  - [Training stability](#training-stability) (28)
+  - [Latent reasoning](#latent-reasoning) (24)
+- [⚙️ Efficiency & Training](#-efficiency--training) (71)
+  - [Training stability](#training-stability) (30)
   - [Inference efficiency](#inference-efficiency) (41)
 - [🧪 Surveys and Reading Lists](#-surveys-and-reading-lists) (2)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
@@ -288,7 +288,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="games-and-planning"></a>
 
 <details>
-<summary><b>Games and planning (3)</b></summary>
+<summary><b>Games and planning (4)</b></summary>
+
+- **[GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](https://arxiv.org/abs/2612.44595)**  
+  Jiacheng Sui, Zhongxu Sun, Zhicheng Liu, Wenlin Liu, et al. · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.44595)]  
+  1B recurrent VLA controller using a weight-shared Loop Transformer with a non-autoregressive pointer readout. High-confidence Loop-1 actions lock and guide Loop-2 refinement. On 20 GameDojo games it reaches 41.7% Easy real-time win rate at 141.9 ms per step, and 31.0% vs 16.0% task completion on GameLoop-Bench in GTA V.
 
 - **[centillex-labs/looped-tetris](https://github.com/centillex-labs/looped-tetris)**  
   centillex-labs · *GitHub* · 2026-12-03 · `💻 code / results`  
@@ -373,7 +378,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (22)</b></summary>
+<summary><b>Latent reasoning (24)</b></summary>
+
+- **[From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm)**  
+  Shanghai Artificial Intelligence Laboratory · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/smart-pigsy/circuit-reuse-looped-lm)] ![GitHub stars](https://img.shields.io/github/stars/smart-pigsy/circuit-reuse-looped-lm?style=social)  
+  Code and results for a study across 37 models and 143 operators of whether a Transformer can reuse an intermediate result within one forward pass. On frozen Nanbeige Base v2, a shared rank-16 Relay (196,608 parameters) raises four-pass ALAL accuracy from 10.0% to 80.8%.
+
+- **[The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807)**  
+  Jiaheng Chen · *Preprint* · 2026-12-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.43807)]  
+  Studies whether independently fine-tuned looped Transformer specialists keep a shared hidden-state communication interface. Across four benchmarks they approach full-depth ensemble accuracy at roughly half the estimated inference FLOPs. A receiver can use a fact from the sender's context but not one from its weights.
 
 - **[Thinking is Talking: Looped Transformers Natively Support Latent Communication](https://arxiv.org/abs/2612.16395)**  
   *Preprint* · 2026-12-19 · `📝 preprint`  
@@ -494,12 +509,22 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (28)</b></summary>
+<summary><b>Training stability (30)</b></summary>
+
+- **[ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397)**  
+  Yecheng Wu, Song Han, Han Cai · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.44397)] [[Code](https://github.com/jet-ai-projects/ReDAPT)] ![GitHub stars](https://img.shields.io/github/stars/jet-ai-projects/ReDAPT?style=social)  
+  Two-stage pipeline (SFT, then on-policy distillation) converting post-trained Transformers into looped models with three passes through middle layers. Applied to six Qwen3, OLMo 3 and Ministral 3 models (1.7B to 30B MoE). Average gains are 13.4 points on competition math and 19.3 points on code.
 
 - **[LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385)**  
   *Preprint* · 2026-12-14 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.12385)]  
   Knowledge distillation for looped language models that accounts for recurrent computation. Readouts at different recurrent depths produce reasoning trajectories of different lengths, so a single teacher trajectory gives uneven supervision across loops. The method is student-aware.
+
+- **[me-daniel/Schleife](https://github.com/me-daniel/Schleife)**  
+  me-daniel · *GitHub* · 2026-12-09 · `💻 code / results`  
+  [[Code](https://github.com/me-daniel/Schleife)] ![GitHub stars](https://img.shields.io/github/stars/me-daniel/Schleife?style=social)  
+  Small transformers trained from scratch on TinyStories comparing a looped model (4 blocks run 3 times, 8.65M params) with deep, shallow and thin baselines. Seed 17 test loss in nats per token: looped 1.5431, shallow 1.5982, thin 1.5787, deep 1.4811. Also reports decode time per token.
 
 - **[alifejon/looped-transformer](https://github.com/alifejon/looped-transformer)**  
   alifejon · *GitHub* · 2026-12-06 · `💻 code / results`  

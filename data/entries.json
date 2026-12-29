@@ -2305,5 +2305,85 @@
     "repo": "haiquanlu/awesome-efficient-looped-transformers",
     "summary": "Reading list on making looped transformers cheap to train, store and run. Lists 330 papers, 140 with public code, grouped by topic including adaptive depth, KV cache, speculative decoding, efficient training and retrofitting pretrained models.",
     "added": "2026-12-28"
+  },
+  {
+    "id": "gameloop-recurrent-decision-model",
+    "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+    "authors": "Jiacheng Sui, Zhongxu Sun, Zhicheng Liu, Wenlin Liu, et al.",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "games",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44595"
+    },
+    "summary": "1B recurrent VLA controller using a weight-shared Loop Transformer with a non-autoregressive pointer readout. High-confidence Loop-1 actions lock and guide Loop-2 refinement. On 20 GameDojo games it reaches 41.7% Easy real-time win rate at 141.9 ms per step, and 31.0% vs 16.0% task completion on GameLoop-Bench in GTA V.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "redapt-recurrent-depth-adaptation",
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "authors": "Yecheng Wu, Song Han, Han Cai",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "training",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44397",
+      "code": "https://github.com/jet-ai-projects/ReDAPT"
+    },
+    "repo": "jet-ai-projects/ReDAPT",
+    "summary": "Two-stage pipeline (SFT, then on-policy distillation) converting post-trained Transformers into looped models with three passes through middle layers. Applied to six Qwen3, OLMo 3 and Ministral 3 models (1.7B to 30B MoE). Average gains are 13.4 points on competition math and 19.3 points on code.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "watermelon-game-looped-transformers",
+    "title": "The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?",
+    "authors": "Jiaheng Chen",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43807"
+    },
+    "summary": "Studies whether independently fine-tuned looped Transformer specialists keep a shared hidden-state communication interface. Across four benchmarks they approach full-depth ensemble accuracy at roughly half the estimated inference FLOPs. A receiver can use a fact from the sender's context but not one from its weights.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "schleife",
+    "title": "me-daniel/Schleife",
+    "authors": "me-daniel",
+    "date": "2026-12-09",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/me-daniel/Schleife"
+    },
+    "repo": "me-daniel/Schleife",
+    "summary": "Small transformers trained from scratch on TinyStories comparing a looped model (4 blocks run 3 times, 8.65M params) with deep, shallow and thin baselines. Seed 17 test loss in nats per token: looped 1.5431, shallow 1.5982, thin 1.5787, deep 1.4811. Also reports decode time per token.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "circuit-reuse-looped-lm",
+    "title": "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers",
+    "authors": "Boxuan Jiang, Lingyu Li, Yan Teng, Xia Hu",
+    "org": "Shanghai Artificial Intelligence Laboratory",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/smart-pigsy/circuit-reuse-looped-lm"
+    },
+    "repo": "smart-pigsy/circuit-reuse-looped-lm",
+    "summary": "Code and results for a study across 37 models and 143 operators of whether a Transformer can reuse an intermediate result within one forward pass. On frozen Nanbeige Base v2, a shared rank-16 Relay (196,608 parameters) raises four-pass ALAL accuracy from 10.0% to 80.8%.",
+    "added": "2026-12-29"
   }
 ]
