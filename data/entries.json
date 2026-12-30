@@ -2401,5 +2401,66 @@
     "repo": "GaneshKar1/looped-transformer-vs-reg-transformer",
     "summary": "Tests whether a 4-layer transformer looped 3 times can use extra test-time loops on variable-chain tracing, with training on 1-8 hops and testing on 1-16. With 6 test loops, loop4x3 reaches 0.81 accuracy at 16 hops, against 0.13 for dense12. A random-loop, input-injection variant saturates earlier. Single seed.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "looping-reduce-cot-length",
+    "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+    "authors": "Xiaoyang Chen, Zefeng He, Xinyu Zhang, Yunkai Chai, et al.",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45939"
+    },
+    "summary": "Compares weight-tied pretrained looped LLMs with untied counterparts across six open-weight models under an identical long-CoT SFT setup. With per-token computation matched, untied models beat shared ones in accuracy on all pairs and give shorter responses. Concludes gains and CoT shortening come from compute scaling, not parameter reuse.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "transloopmpc",
+    "title": "TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers",
+    "authors": "Athanasios Zeris",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45637"
+    },
+    "summary": "Applies model predictive control at recurrent boundaries of the pretrained Ouro looped language model. It adjusts attention and feed-forward residual gains at inference without retraining, using an identified dynamical model. Answer accuracy improves slightly over nominal inference in evaluated samples; an advantage over simpler controllers is not established.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "looped-nodepfn",
+    "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+    "authors": "Jeongwhan Choi, Jonghyeok Shin, Jongwoo Kim, Woosung Kang, et al.",
+    "date": "2026-12-28",
+    "venue": "ICLR 2027",
+    "category": "dynamic-depth",
+    "kind": "paper",
+    "evidence": "peer",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45524"
+    },
+    "summary": "Analyzes depth in the 12-layer NodePFN across 23 benchmarks, then proposes Looped NodePFN: one block applied repeatedly, with depth chosen per graph from held-out labeled nodes. With one-tenth of the parameters it reaches a 64.0% mean score versus 64.6% for the 12-layer model, and predicts up to 5.1 times faster.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "loop-hidden-geom",
+    "title": "tawheedrony/loop_hidden_geom",
+    "authors": "tawheedrony",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "interpretability",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tawheedrony/loop_hidden_geom"
+    },
+    "repo": "tawheedrony/loop_hidden_geom",
+    "summary": "Tracks last-token hidden-state geometry through every layer application of six looped models and two non-looped models. Reports that only Huginn settles to a fixed state, and that deleting the top direction at pass boundaries in Nanbeige and Dory changes loss by less than 0.01 nats. Measured on next-token loss.",
+    "added": "2026-12-29"
   }
 ]

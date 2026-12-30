@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-153-blue)
+![Entries](https://img.shields.io/badge/entries-157-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,22 +18,22 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 - **2026-12-29** · [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm) (Latent reasoning)
 - **2026-12-29** · [GaneshKar1/looped-transformer-vs-reg-transformer](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer) (Latent reasoning)
+- **2026-12-29** · [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939) (Latent reasoning)
+- **2026-12-29** · [tawheedrony/loop_hidden_geom](https://github.com/tawheedrony/loop_hidden_geom) (Interpretability and analysis)
 - **2026-12-29** · [GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](https://arxiv.org/abs/2612.44595) (Games and planning)
 - **2026-12-29** · [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) (Training stability)
+- **2026-12-29** · [TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers](https://arxiv.org/abs/2612.45637) (Inference efficiency)
+- **2026-12-29** · [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524) (Dynamic depth and halting)
 - **2026-12-29** · [The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807) (Latent reasoning)
 - **2026-12-29** · [me-daniel/Schleife](https://github.com/me-daniel/Schleife) (Training stability)
 - **2026-12-28** · [U-Loop: Rethinking Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.41726) (Inference efficiency)
 - **2026-12-28** · [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080) (Inference efficiency)
-- **2026-12-28** · [Thinking is Talking: Looped Transformers Natively Support Latent Communication](https://arxiv.org/abs/2612.16395) (Latent reasoning)
-- **2026-12-28** · [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467) (Inference efficiency)
-- **2026-12-28** · [When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers](https://arxiv.org/abs/2612.15632) (Latent reasoning)
-- **2026-12-28** · [haiquanlu/awesome-efficient-looped-transformers](https://github.com/haiquanlu/awesome-efficient-looped-transformers) (Surveys and Reading Lists)
 
 ## Contents
 
-- [🔁 Architectures](#-architectures) (14)
+- [🔁 Architectures](#-architectures) (15)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (5)
-  - [Dynamic depth and halting](#dynamic-depth-and-halting) (9)
+  - [Dynamic depth and halting](#dynamic-depth-and-halting) (10)
 - [🖼️ Beyond Language](#-beyond-language) (27)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (5)
   - [Vision and geometry](#vision-and-geometry) (14)
@@ -41,12 +41,13 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [Robotics and policies](#robotics-and-policies) (2)
   - [Games and planning](#games-and-planning) (4)
   - [Molecules and science](#molecules-and-science) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (33)
+- [📐 Theory & Reasoning](#-theory--reasoning) (35)
   - [Expressivity results](#expressivity-results) (8)
-  - [Latent reasoning](#latent-reasoning) (25)
-- [⚙️ Efficiency & Training](#-efficiency--training) (71)
+  - [Latent reasoning](#latent-reasoning) (26)
+  - [Interpretability and analysis](#interpretability-and-analysis) (1)
+- [⚙️ Efficiency & Training](#-efficiency--training) (72)
   - [Training stability](#training-stability) (30)
-  - [Inference efficiency](#inference-efficiency) (41)
+  - [Inference efficiency](#inference-efficiency) (42)
 - [🧪 Surveys and Reading Lists](#-surveys-and-reading-lists) (2)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
@@ -94,7 +95,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="dynamic-depth-and-halting"></a>
 
 <details>
-<summary><b>Dynamic depth and halting (9)</b></summary>
+<summary><b>Dynamic depth and halting (10)</b></summary>
+
+- **[Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524)**  
+  Jeongwhan Choi, Jonghyeok Shin, Jongwoo Kim, Woosung Kang, et al. · *ICLR 2027* · 2026-12-28 · `📄 peer-reviewed`  
+  [[Paper](https://arxiv.org/abs/2612.45524)]  
+  Analyzes depth in the 12-layer NodePFN across 23 benchmarks, then proposes Looped NodePFN: one block applied repeatedly, with depth chosen per graph from held-out labeled nodes. With one-tenth of the parameters it reaches a 64.0% mean score versus 64.6% for the 12-layer model, and predicts up to 5.1 times faster.
 
 - **[ASH: Activation Snapshot Halting](https://github.com/itsflownium/ash)**  
   itsflownium · *GitHub* · 2026-12-02 · `💻 code / results`  
@@ -378,7 +384,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (25)</b></summary>
+<summary><b>Latent reasoning (26)</b></summary>
 
 - **[From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm)**  
   Shanghai Artificial Intelligence Laboratory · *GitHub* · 2026-12-29 · `💻 code / results`  
@@ -389,6 +395,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   GaneshKar1 · *GitHub* · 2026-12-29 · `💻 code / results`  
   [[Code](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer)] ![GitHub stars](https://img.shields.io/github/stars/GaneshKar1/looped-transformer-vs-reg-transformer?style=social)  
   Tests whether a 4-layer transformer looped 3 times can use extra test-time loops on variable-chain tracing, with training on 1-8 hops and testing on 1-16. With 6 test loops, loop4x3 reaches 0.81 accuracy at 16 hops, against 0.13 for dense12. A random-loop, input-injection variant saturates earlier. Single seed.
+
+- **[Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939)**  
+  Xiaoyang Chen, Zefeng He, Xinyu Zhang, Yunkai Chai, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45939)]  
+  Compares weight-tied pretrained looped LLMs with untied counterparts across six open-weight models under an identical long-CoT SFT setup. With per-token computation matched, untied models beat shared ones in accuracy on all pairs and give shorter responses. Concludes gains and CoT shortening come from compute scaling, not parameter reuse.
 
 - **[The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807)**  
   Jiaheng Chen · *Preprint* · 2026-12-27 · `📝 preprint`  
@@ -504,6 +515,18 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   OSU NLP Group · *GitHub* · 2026-04-07 · `💻 code / results`  
   [[Paper](https://arxiv.org/abs/2604.07822)] [[Code](https://github.com/OSU-NLP-Group/Loop-Think-Generalize)] ![GitHub stars](https://img.shields.io/github/stars/OSU-NLP-Group/Loop-Think-Generalize?style=social)  
   Code, data and select checkpoints for Loop, Think, & Generalize: Implicit Reasoning in Recurrent-Depth Transformers (COLM 2026), covering systematic generalization and recursion extrapolation, with training scripts for systematicity and depth extrapolation experiments.
+
+</details>
+
+<a id="interpretability-and-analysis"></a>
+
+<details>
+<summary><b>Interpretability and analysis (1)</b></summary>
+
+- **[tawheedrony/loop_hidden_geom](https://github.com/tawheedrony/loop_hidden_geom)**  
+  tawheedrony · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/tawheedrony/loop_hidden_geom)] ![GitHub stars](https://img.shields.io/github/stars/tawheedrony/loop_hidden_geom?style=social)  
+  Tracks last-token hidden-state geometry through every layer application of six looped models and two non-looped models. Reports that only Huginn settles to a fixed state, and that deleting the top direction at pass boundaries in Nanbeige and Dory changes loss by less than 0.01 nats. Measured on next-token loss.
 
 </details>
 
@@ -671,7 +694,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (41)</b></summary>
+<summary><b>Inference efficiency (42)</b></summary>
+
+- **[TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers](https://arxiv.org/abs/2612.45637)**  
+  Athanasios Zeris · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45637)]  
+  Applies model predictive control at recurrent boundaries of the pretrained Ouro looped language model. It adjusts attention and feed-forward residual gains at inference without retraining, using an identified dynamical model. Answer accuracy improves slightly over nominal inference in evaluated samples; an advantage over simpler controllers is not established.
 
 - **[U-Loop: Rethinking Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.41726)**  
   Yanzuo Jiang, Tonghan Wang · *Preprint* · 2026-12-25 · `📝 preprint`  

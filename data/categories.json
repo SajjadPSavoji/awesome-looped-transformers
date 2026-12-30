@@ -60,6 +60,10 @@
       {
         "id": "reasoning",
         "title": "Latent reasoning"
+      },
+      {
+        "id": "interpretability",
+        "title": "Interpretability and analysis"
       }
     ]
   },
