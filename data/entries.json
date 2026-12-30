@@ -2462,5 +2462,57 @@
     "repo": "tawheedrony/loop_hidden_geom",
     "summary": "Tracks last-token hidden-state geometry through every layer application of six looped models and two non-looped models. Reports that only Huginn settles to a fixed state, and that deleting the top direction at pass boundaries in Nanbeige and Dory changes loss by less than 0.01 nats. Measured on next-token loss.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "weight-space-programming-as-compilation",
+    "title": "Weight-Space Programming as Compilation",
+    "authors": "Ahmed Bahloul",
+    "org": "Technical University of Munich",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "expressivity",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46094",
+      "code": "https://github.com/ahmedehabb/wsp-compiler",
+      "post": "https://ahmedehabb.github.io/blog/2026/weight-space-programming-as-compilation/"
+    },
+    "repo": "ahmedehabb/wsp-compiler",
+    "summary": "Introduces wsp-compiler, a deterministic framework that lowers Python logic to PyTorch weights without gradient descent. It reaches a 0.962 mean score on eight WeightBench tasks. It also compiles formally verified looped Transformers, including exact A* search, plain Python programs and a 3-layer RISC CPU.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "leapstep",
+    "title": "LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers",
+    "authors": "Xuanqi Zhang, Yushu Li, Jiaqi Liu, Xiaoxiao Li",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45988",
+      "project": "https://leapstep-loop.github.io/leapstep/"
+    },
+    "summary": "Finds that a linear map of the first residual explains 23% to 83% of the next update's variance across eight looped models. LeapStep predicts remaining displacement from early residuals. On Huginn (3.5B), over four math benchmarks, it cuts decoding depth by 33.9% versus native early exit. At batch size 16 it gives 1.95x over native early exit.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "tfwe-loopgate",
+    "title": "tfwe/loopgate",
+    "authors": "tfwe",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "expressivity",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tfwe/loopgate",
+      "project": "https://carloflores.com/loopgate/"
+    },
+    "repo": "tfwe/loopgate",
+    "summary": "Compiles an externally clocked digital computer into 146 nonzero weights of a frozen looped transformer that runs circuits of up to 128 gates. A single Triton launch runs 4,096 distinct netlists in 3.38 ms (N=64). PyTorch FP16/BF16 runs are 100% bit-exact across 224 test cases. Includes a WebGPU demo.",
+    "added": "2026-12-30"
   }
 ]

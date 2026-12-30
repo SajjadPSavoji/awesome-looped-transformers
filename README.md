@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-157-blue)
+![Entries](https://img.shields.io/badge/entries-160-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,9 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094) (Expressivity results)
+- **2026-12-30** · [LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.45988) (Inference efficiency)
+- **2026-12-30** · [tfwe/loopgate](https://github.com/tfwe/loopgate) (Expressivity results)
 - **2026-12-29** · [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm) (Latent reasoning)
 - **2026-12-29** · [GaneshKar1/looped-transformer-vs-reg-transformer](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer) (Latent reasoning)
 - **2026-12-29** · [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939) (Latent reasoning)
@@ -25,9 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-29** · [TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers](https://arxiv.org/abs/2612.45637) (Inference efficiency)
 - **2026-12-29** · [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524) (Dynamic depth and halting)
 - **2026-12-29** · [The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807) (Latent reasoning)
-- **2026-12-29** · [me-daniel/Schleife](https://github.com/me-daniel/Schleife) (Training stability)
-- **2026-12-28** · [U-Loop: Rethinking Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.41726) (Inference efficiency)
-- **2026-12-28** · [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080) (Inference efficiency)
 
 ## Contents
 
@@ -41,13 +41,13 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [Robotics and policies](#robotics-and-policies) (2)
   - [Games and planning](#games-and-planning) (4)
   - [Molecules and science](#molecules-and-science) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (35)
-  - [Expressivity results](#expressivity-results) (8)
+- [📐 Theory & Reasoning](#-theory--reasoning) (37)
+  - [Expressivity results](#expressivity-results) (10)
   - [Latent reasoning](#latent-reasoning) (26)
   - [Interpretability and analysis](#interpretability-and-analysis) (1)
-- [⚙️ Efficiency & Training](#-efficiency--training) (72)
+- [⚙️ Efficiency & Training](#-efficiency--training) (73)
   - [Training stability](#training-stability) (30)
-  - [Inference efficiency](#inference-efficiency) (42)
+  - [Inference efficiency](#inference-efficiency) (43)
 - [🧪 Surveys and Reading Lists](#-surveys-and-reading-lists) (2)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
@@ -337,7 +337,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="expressivity-results"></a>
 
 <details>
-<summary><b>Expressivity results (8)</b></summary>
+<summary><b>Expressivity results (10)</b></summary>
+
+- **[Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094)**  
+  Technical University of Munich · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46094)] [[Post](https://ahmedehabb.github.io/blog/2026/weight-space-programming-as-compilation/)] [[Code](https://github.com/ahmedehabb/wsp-compiler)] ![GitHub stars](https://img.shields.io/github/stars/ahmedehabb/wsp-compiler?style=social)  
+  Introduces wsp-compiler, a deterministic framework that lowers Python logic to PyTorch weights without gradient descent. It reaches a 0.962 mean score on eight WeightBench tasks. It also compiles formally verified looped Transformers, including exact A* search, plain Python programs and a 3-layer RISC CPU.
+
+- **[tfwe/loopgate](https://github.com/tfwe/loopgate)**  
+  tfwe · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/tfwe/loopgate)] [[Project](https://carloflores.com/loopgate/)] ![GitHub stars](https://img.shields.io/github/stars/tfwe/loopgate?style=social)  
+  Compiles an externally clocked digital computer into 146 nonzero weights of a frozen looped transformer that runs circuits of up to 128 gates. A single Triton launch runs 4,096 distinct netlists in 3.38 ms (N=64). PyTorch FP16/BF16 runs are 100% bit-exact across 224 test cases. Includes a WebGPU demo.
 
 - **[Depth Is Not Enough: Compositional Generalization in Looped Transformers](https://arxiv.org/abs/2612.12889)**  
   *Preprint* · 2026-12-15 · `📝 preprint`  
@@ -694,7 +704,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (42)</b></summary>
+<summary><b>Inference efficiency (43)</b></summary>
+
+- **[LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.45988)**  
+  Xuanqi Zhang, Yushu Li, Jiaqi Liu, Xiaoxiao Li · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45988)] [[Project](https://leapstep-loop.github.io/leapstep/)]  
+  Finds that a linear map of the first residual explains 23% to 83% of the next update's variance across eight looped models. LeapStep predicts remaining displacement from early residuals. On Huginn (3.5B), over four math benchmarks, it cuts decoding depth by 33.9% versus native early exit. At batch size 16 it gives 1.95x over native early exit.
 
 - **[TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers](https://arxiv.org/abs/2612.45637)**  
   Athanasios Zeris · *Preprint* · 2026-12-28 · `📝 preprint`  
