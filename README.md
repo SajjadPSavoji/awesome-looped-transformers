@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-160-blue)
+![Entries](https://img.shields.io/badge/entries-162-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,9 +16,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [RevMomLoop: Exact O(1)-Activation-Memory Full-Depth Backpropagation for Looped Transformers via Unit-Gain Momentum Reversibility](https://github.com/invram-labs/revmom-loop) (Training stability)
 - **2026-12-30** · [Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094) (Expressivity results)
 - **2026-12-30** · [LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.45988) (Inference efficiency)
 - **2026-12-30** · [tfwe/loopgate](https://github.com/tfwe/loopgate) (Expressivity results)
+- **2026-12-30** · [How Weight Quantization Changes Adaptive Computation in Looped Language Models](https://github.com/GambiTechnologies/looped-transformers-halting-rule-quantization) (Dynamic depth and halting)
 - **2026-12-29** · [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm) (Latent reasoning)
 - **2026-12-29** · [GaneshKar1/looped-transformer-vs-reg-transformer](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer) (Latent reasoning)
 - **2026-12-29** · [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939) (Latent reasoning)
@@ -26,14 +28,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-29** · [GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](https://arxiv.org/abs/2612.44595) (Games and planning)
 - **2026-12-29** · [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) (Training stability)
 - **2026-12-29** · [TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers](https://arxiv.org/abs/2612.45637) (Inference efficiency)
-- **2026-12-29** · [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524) (Dynamic depth and halting)
-- **2026-12-29** · [The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807) (Latent reasoning)
 
 ## Contents
 
-- [🔁 Architectures](#-architectures) (15)
+- [🔁 Architectures](#-architectures) (16)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (5)
-  - [Dynamic depth and halting](#dynamic-depth-and-halting) (10)
+  - [Dynamic depth and halting](#dynamic-depth-and-halting) (11)
 - [🖼️ Beyond Language](#-beyond-language) (27)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (5)
   - [Vision and geometry](#vision-and-geometry) (14)
@@ -45,8 +45,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [Expressivity results](#expressivity-results) (10)
   - [Latent reasoning](#latent-reasoning) (26)
   - [Interpretability and analysis](#interpretability-and-analysis) (1)
-- [⚙️ Efficiency & Training](#-efficiency--training) (73)
-  - [Training stability](#training-stability) (30)
+- [⚙️ Efficiency & Training](#-efficiency--training) (74)
+  - [Training stability](#training-stability) (31)
   - [Inference efficiency](#inference-efficiency) (43)
 - [🧪 Surveys and Reading Lists](#-surveys-and-reading-lists) (2)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
@@ -95,12 +95,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="dynamic-depth-and-halting"></a>
 
 <details>
-<summary><b>Dynamic depth and halting (10)</b></summary>
+<summary><b>Dynamic depth and halting (11)</b></summary>
 
 - **[Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524)**  
   Jeongwhan Choi, Jonghyeok Shin, Jongwoo Kim, Woosung Kang, et al. · *ICLR 2027* · 2026-12-28 · `📄 peer-reviewed`  
   [[Paper](https://arxiv.org/abs/2612.45524)]  
   Analyzes depth in the 12-layer NodePFN across 23 benchmarks, then proposes Looped NodePFN: one block applied repeatedly, with depth chosen per graph from held-out labeled nodes. With one-tenth of the parameters it reaches a 64.0% mean score versus 64.6% for the 12-layer model, and predicts up to 5.1 times faster.
+
+- **[How Weight Quantization Changes Adaptive Computation in Looped Language Models](https://github.com/GambiTechnologies/looped-transformers-halting-rule-quantization)**  
+  GambiTechnologies · *GitHub* · 2026-12-27 · `💻 code / results`  
+  [[Code](https://github.com/GambiTechnologies/looped-transformers-halting-rule-quantization)] ![GitHub stars](https://img.shields.io/github/stars/GambiTechnologies/looped-transformers-halting-rule-quantization?style=social)  
+  Cache-free Ouro-1.4B experiments on whether halting rules survive weight quantization. On 3,000 held-out science questions, recalibrating thresholds gave 2,453 correct versus 2,451 with the original thresholds at similar latency. The original model stopped at two loops on 1,162 questions and the quantized model on 27. Preprint, not peer reviewed.
 
 - **[ASH: Activation Snapshot Halting](https://github.com/itsflownium/ash)**  
   itsflownium · *GitHub* · 2026-12-02 · `💻 code / results`  
@@ -547,7 +552,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (30)</b></summary>
+<summary><b>Training stability (31)</b></summary>
+
+- **[RevMomLoop: Exact O(1)-Activation-Memory Full-Depth Backpropagation for Looped Transformers via Unit-Gain Momentum Reversibility](https://github.com/invram-labs/revmom-loop)**  
+  InVRAM Labs · *GitHub* · 2026-12-30 · `💻 code / results`  
+  [[Code](https://github.com/invram-labs/revmom-loop)] ![GitHub stars](https://img.shields.io/github/stars/invram-labs/revmom-loop?style=social)  
+  Lifts the looped transformer residual stream into a damped heavy-ball system with a velocity state. States are reconstructed algebraically in the backward pass, so no per-step activations are cached. At R=128 (B=8, T=256, D=384, RTX 3060) it uses 2.94x less activation VRAM than per-step torch.utils.checkpoint (154.4 MB vs. 454.3 MB). It reports gradient cosine similarity of 1.0000000.
 
 - **[ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397)**  
   Yecheng Wu, Song Han, Han Cai · *Preprint* · 2026-12-28 · `📝 preprint`  

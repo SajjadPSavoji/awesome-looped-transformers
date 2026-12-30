@@ -2514,5 +2514,38 @@
     "repo": "tfwe/loopgate",
     "summary": "Compiles an externally clocked digital computer into 146 nonzero weights of a frozen looped transformer that runs circuits of up to 128 gates. A single Triton launch runs 4,096 distinct netlists in 3.38 ms (N=64). PyTorch FP16/BF16 runs are 100% bit-exact across 224 test cases. Includes a WebGPU demo.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "revmomloop-reversible-momentum-looped-transformer",
+    "title": "RevMomLoop: Exact O(1)-Activation-Memory Full-Depth Backpropagation for Looped Transformers via Unit-Gain Momentum Reversibility",
+    "authors": "Christopher J. H. Christensen",
+    "org": "InVRAM Labs",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/invram-labs/revmom-loop"
+    },
+    "repo": "invram-labs/revmom-loop",
+    "summary": "Lifts the looped transformer residual stream into a damped heavy-ball system with a velocity state. States are reconstructed algebraically in the backward pass, so no per-step activations are cached. At R=128 (B=8, T=256, D=384, RTX 3060) it uses 2.94x less activation VRAM than per-step torch.utils.checkpoint (154.4 MB vs. 454.3 MB). It reports gradient cosine similarity of 1.0000000.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "halting-rules-quantization-ouro",
+    "title": "How Weight Quantization Changes Adaptive Computation in Looped Language Models",
+    "authors": "GambiTechnologies",
+    "date": "2026-12-27",
+    "venue": "GitHub",
+    "category": "dynamic-depth",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/GambiTechnologies/looped-transformers-halting-rule-quantization"
+    },
+    "repo": "GambiTechnologies/looped-transformers-halting-rule-quantization",
+    "summary": "Cache-free Ouro-1.4B experiments on whether halting rules survive weight quantization. On 3,000 held-out science questions, recalibrating thresholds gave 2,453 correct versus 2,451 with the original thresholds at similar latency. The original model stopped at two loops on 1,162 questions and the quantized model on 27. Preprint, not peer reviewed.",
+    "added": "2026-12-30"
   }
 ]
