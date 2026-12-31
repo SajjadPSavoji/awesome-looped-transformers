@@ -44,6 +44,10 @@
       {
         "id": "science-molecules",
         "title": "Molecules and science"
+      },
+      {
+        "id": "forecasting",
+        "title": "Forecasting and time series"
       }
     ]
   },

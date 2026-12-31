@@ -2594,5 +2594,285 @@
     "repo": "lianglongwu01/zero-fixpoint-banach",
     "summary": "Router-free dynamic computation depth for Looped Transformers using spectral contraction, bias=False and row-stochastic attention, with stopping on arrival and convergence. On 64-node pointer chasing over 3 seeds, it reports 100.0% accuracy at 2x+ the training depth and 2.55x fewer steps on easy queries, against a fixed-14-step baseline.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "loop-connections-layer-wise-memory",
+    "title": "Loop Connections: Improving In-Context Learning with Layer-Wise Memory",
+    "authors": "Xianhe Chen, Hao Chen, Yucheng Xia, Yihong Dong",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "training",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48093"
+    },
+    "summary": "Introduces LT-LC, a looped transformer that links each layer's update in one loop to its input in the next. Proves lower population risk and faster training than standard looped transformers in in-context linear regression, and bounds hidden-state norms. Experiments cover numerical in-context learning and language modelling.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "loopcache-2",
+    "title": "zZzZ9zZ9/LoopCache",
+    "authors": "zZzZ9zZ9",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/zZzZ9zZ9/LoopCache"
+    },
+    "repo": "zZzZ9zZ9/LoopCache",
+    "summary": "Self-speculative decoding for looped transformers at long context. Intermediate loops draft tokens while the model verifies earlier positions, with confidence-gated draft updates, rotating prefix KV cache and shallow-layer KV selection. CLI supports Ouro-1.4B/2.6B, Huginn-3.5B and Raven variants, with Triton kernels and CUDA Graphs.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "residualquant-2",
+    "title": "heejunkim00/ResidualQuant",
+    "authors": "heejunkim00",
+    "date": "2026-10-28",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/heejunkim00/ResidualQuant"
+    },
+    "repo": "heejunkim00/ResidualQuant",
+    "summary": "Low-bit KV cache quantization for looped transformers. Earlier loops are stored as INT2 residuals relative to an INT4 last-loop anchor, using least-squares scaling and shared rotations. Packed CUDA attention kernels integrate with vLLM's paged cache. Evaluated on Ouro-1.4B, Ouro-2.6B and Huginn-3.5B with GSM8K, MATH500, HumanEval and MBPP.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "loopflash",
+    "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
+    "authors": "Not stated",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26350"
+    },
+    "summary": "A self-speculative decoder for looped transformers. Trained low-rank adapters applied only at temporary noise positions let the target model's own shallow loops predict several future tokens in parallel, so early-loop predictions hide more decoding latency.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "dont-restart-the-loop",
+    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+    "authors": "Not stated",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "diffusion",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24815",
+      "code": "https://github.com/sdi1100041/carry-looped-diffusion"
+    },
+    "repo": "sdi1100041/carry-looped-diffusion",
+    "summary": "Looped diffusion language models iterate over denoising steps and over loop iterations within each step. In the standard form only the partially unmasked sequence passes between denoising steps. The paper carries state, including hidden states and predictions at masked positions, across steps.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "helixloop",
+    "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+    "authors": "Not stated",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "mol",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24497"
+    },
+    "summary": "HelixLoop separates unshared prelude and coda layers around an intact standard-attention core with a lightweight Loop Transition Block at each pass exit. It targets diminishing returns after a few passes and abrupt readout shifts at shared exits, alongside Attention Residuals.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "orthogonal-looped-transformer",
+    "title": "Orthogonal Looped Transformer",
+    "authors": "Not stated",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "training",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24410"
+    },
+    "summary": "OLT constrains each attention and MLP update to be orthogonal to the hidden state entering that branch. At matched token budgets it lowers validation perplexity at 4 and 8 loops across four backbones (81M to 330M parameters) and improves mean five-shot accuracy across 11 tasks at 8 loops.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "where-does-more-computation-help-geospatial",
+    "title": "Where Does More Computation Help? Investigating Spatial Heterogeneity in Geospatial Forecasting with Looped Transformers",
+    "authors": "Not stated",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "forecasting",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23966"
+    },
+    "summary": "Develops two looped Transformer architectures for geospatial forecasting, Mid-Loop and Tail-Loop, which repeatedly execute the middle and final spatial blocks. Asks whether different locations benefit from different amounts of computation, and evaluates training from scratch.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "graph-looped-transformer",
+    "title": "Graph-Looped Transformer",
+    "authors": "Not stated",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "mol",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23876"
+    },
+    "summary": "Proposes Graph-Looped Transformers for the data-constrained, compute-abundant regime. Instead of stacking decoder blocks in a line, it arranges them in a complete graph, building on improved residual connections and looping.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "deltaloop",
+    "title": "DeltaLoop: Controlling Residual Writes in Looped Transformers",
+    "authors": "Not stated",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "training",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22671"
+    },
+    "summary": "Finds that under weight sharing, repeated passes through the same attention layers produce highly aligned updates. Combined with selective residual routing these cause norm spikes and directional collapse across unrelated inputs. DeltaLoop controls the direction and magnitude of residual writes.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "dynamics-of-channel-dominance",
+    "title": "The Dynamics of Channel Dominance in Looped Transformers",
+    "authors": "Not stated",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "interpretability",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.21667"
+    },
+    "summary": "Measures residual-channel dominance in six looped checkpoints and two nonrecurrent controls. Finds single-channel cross-domain dominance in five of six looped models, including all 6,641 test sequences in Ouro. Signed write interventions trace pass-to-pass transitions to cross-channel rival assistance.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "looped-transformers-parameter-efficiency-to-inference-time-scaling",
+    "title": "Looped Transformers: From Parameter Efficiency to Inference-Time Scaling",
+    "authors": "Not stated",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "surveys",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.21644"
+    },
+    "summary": "Examines how architecture and training shape the use of intermediate results in looped transformers across language modeling, computer vision, multimodal reasoning and embodied control. Traces the path from early machine-translation work to recent inference-time scaling studies.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "loopdelta",
+    "title": "LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs",
+    "authors": "Not stated",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.21564"
+    },
+    "summary": "Compresses per-loop KV caches of looped transformers by storing a shared anchor and encoding other loops as residuals. LoopDelta chooses where to spend bits without rerunning the model per candidate, by perturbing each loop to measure output sensitivity to cache errors.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "trading-loops-for-layers",
+    "title": "Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students",
+    "authors": "Not stated",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26865"
+    },
+    "summary": "Unrolls t loops of a pretrained looped model such as Ouro or Huginn into t untied block copies, forming an ordinary feed-forward transformer. Trains it toward the teacher's full-loop behaviour with a rank-32 adapter per block, fitted on gold-labelled multiple-choice data.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "loopwise",
+    "title": "demartinogiuseppe/loopwise",
+    "authors": "demartinogiuseppe",
+    "date": "2026-12-17",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/demartinogiuseppe/loopwise"
+    },
+    "repo": "demartinogiuseppe/loopwise",
+    "summary": "PEFT-style adapter that turns a Hugging Face decoder-only LLM into a prelude/looped-core/coda model, with a probe estimating quality cost before training and an unrolled export. On Qwen2.5-3B, 1000 steps on a Kaggle T4 remove 19% of parameters at ×1.19 WikiText-2 perplexity.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "loopmup",
+    "title": "Outsider565/LoopMuP",
+    "authors": "Outsider565",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Outsider565/LoopMuP",
+      "paper": "https://arxiv.org/abs/2606.18524"
+    },
+    "repo": "Outsider565/LoopMuP",
+    "summary": "Package implementing Loop-μP, which combines residual scaling with width and depth parameterization for Transformers that repeat a shared stack of layers. Includes Llama and nanoGPT reproduction experiments, diagnostics and tests.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "relayloop",
+    "title": "linyewei526/RelayLoop",
+    "authors": "linyewei526",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/linyewei526/RelayLoop",
+      "project": "https://relayloop.github.io/"
+    },
+    "repo": "linyewei526/RelayLoop",
+    "summary": "Splits a looped transformer's recurrent computation across two GPUs for speculative decoding, using existing DFlash2 weights without training. On VarLoop with five loops and early verification after Loop 2, it reaches 3.99x decode throughput of autoregressive decoding and 1.50x DFlash2 with one request.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "loopedspec-bench",
+    "title": "sunshy-1/LoopedSpec-Bench",
+    "authors": "sunshy-1",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/sunshy-1/LoopedSpec-Bench"
+    },
+    "repo": "sunshy-1/LoopedSpec-Bench",
+    "summary": "'The Generalist Edge': compares four general-purpose and five loop-aware speculative decoding methods across model families, math and code tasks, and serving loads. In each setting tested, the fastest method is a trained parallel drafter designed for conventional transformers.",
+    "added": "2026-12-31"
   }
 ]
