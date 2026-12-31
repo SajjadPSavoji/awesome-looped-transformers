@@ -2547,5 +2547,52 @@
     "repo": "GambiTechnologies/looped-transformers-halting-rule-quantization",
     "summary": "Cache-free Ouro-1.4B experiments on whether halting rules survive weight quantization. On 3,000 held-out science questions, recalibrating thresholds gave 2,453 correct versus 2,451 with the original thresholds at similar latency. The original model stopped at two loops on 1,162 questions and the quantized model on 27. Preprint, not peer reviewed.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "foresighter-thinking-beyond-the-next-token",
+    "title": "Foresighter: Thinking Beyond the Next Token",
+    "authors": "Zihan Shao, Siyu Chen, Xuyuan Xiong, Jianliang He, et al.",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47510"
+    },
+    "summary": "Foresighter forms a soft draft of the next token. A second pass through the same backbone conditions on the draft and predicts what follows. The pass reuses the prefix KV and discards its temporary KV. With full-parameter SFT of Qwen3.5-2B, mean accuracy on 22 tasks rises 0.97 points over standard SFT and 1.48 points over looping with shared KV.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "code-pointer-looped-transformers",
+    "title": "yongkyunlee/code-pointer-looped-transformers",
+    "authors": "yongkyunlee",
+    "date": "2026-12-07",
+    "venue": "GitHub",
+    "category": "interpretability",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/yongkyunlee/code-pointer-looped-transformers"
+    },
+    "repo": "yongkyunlee/code-pointer-looped-transformers",
+    "summary": "Code and results behind the Code Pointer post on loop Transformers. Experiment folders cover shared-layer weight values, retrieval and tool-call tasks, depth sweeps past trained depth for Ouro, Huginn and a regular Qwen, state-stability tests, rule tracing beyond training length, and looped mixture-of-experts routing.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "zero-fixpoint-banach",
+    "title": "lianglongwu01/zero-fixpoint-banach",
+    "authors": "lianglongwu01",
+    "date": "2026-12-31",
+    "venue": "GitHub",
+    "category": "dynamic-depth",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/lianglongwu01/zero-fixpoint-banach"
+    },
+    "repo": "lianglongwu01/zero-fixpoint-banach",
+    "summary": "Router-free dynamic computation depth for Looped Transformers using spectral contraction, bias=False and row-stochastic attention, with stopping on arrival and convergence. On 64-node pointer chasing over 3 seeds, it reports 100.0% accuracy at 2x+ the training depth and 2.55x fewer steps on easy queries, against a fixed-14-step baseline.",
+    "added": "2026-12-30"
   }
 ]

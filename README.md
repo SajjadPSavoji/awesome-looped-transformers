@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-162-blue)
+![Entries](https://img.shields.io/badge/entries-165-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,24 +16,24 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [lianglongwu01/zero-fixpoint-banach](https://github.com/lianglongwu01/zero-fixpoint-banach) (Dynamic depth and halting)
 - **2026-12-30** · [RevMomLoop: Exact O(1)-Activation-Memory Full-Depth Backpropagation for Looped Transformers via Unit-Gain Momentum Reversibility](https://github.com/invram-labs/revmom-loop) (Training stability)
+- **2026-12-30** · [Foresighter: Thinking Beyond the Next Token](https://arxiv.org/abs/2612.47510) (Inference efficiency)
 - **2026-12-30** · [Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094) (Expressivity results)
 - **2026-12-30** · [LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.45988) (Inference efficiency)
 - **2026-12-30** · [tfwe/loopgate](https://github.com/tfwe/loopgate) (Expressivity results)
 - **2026-12-30** · [How Weight Quantization Changes Adaptive Computation in Looped Language Models](https://github.com/GambiTechnologies/looped-transformers-halting-rule-quantization) (Dynamic depth and halting)
+- **2026-12-30** · [yongkyunlee/code-pointer-looped-transformers](https://github.com/yongkyunlee/code-pointer-looped-transformers) (Interpretability and analysis)
 - **2026-12-29** · [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://github.com/smart-pigsy/circuit-reuse-looped-lm) (Latent reasoning)
 - **2026-12-29** · [GaneshKar1/looped-transformer-vs-reg-transformer](https://github.com/GaneshKar1/looped-transformer-vs-reg-transformer) (Latent reasoning)
 - **2026-12-29** · [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939) (Latent reasoning)
 - **2026-12-29** · [tawheedrony/loop_hidden_geom](https://github.com/tawheedrony/loop_hidden_geom) (Interpretability and analysis)
-- **2026-12-29** · [GameLoop: Recurrent Decision Model for Real-Time Visual Game Control](https://arxiv.org/abs/2612.44595) (Games and planning)
-- **2026-12-29** · [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) (Training stability)
-- **2026-12-29** · [TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers](https://arxiv.org/abs/2612.45637) (Inference efficiency)
 
 ## Contents
 
-- [🔁 Architectures](#-architectures) (16)
+- [🔁 Architectures](#-architectures) (17)
   - [Mixture-of-loops and routing](#mixture-of-loops-and-routing) (5)
-  - [Dynamic depth and halting](#dynamic-depth-and-halting) (11)
+  - [Dynamic depth and halting](#dynamic-depth-and-halting) (12)
 - [🖼️ Beyond Language](#-beyond-language) (27)
   - [Looped diffusion transformers](#looped-diffusion-transformers) (5)
   - [Vision and geometry](#vision-and-geometry) (14)
@@ -41,13 +41,13 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [Robotics and policies](#robotics-and-policies) (2)
   - [Games and planning](#games-and-planning) (4)
   - [Molecules and science](#molecules-and-science) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (37)
+- [📐 Theory & Reasoning](#-theory--reasoning) (38)
   - [Expressivity results](#expressivity-results) (10)
   - [Latent reasoning](#latent-reasoning) (26)
-  - [Interpretability and analysis](#interpretability-and-analysis) (1)
-- [⚙️ Efficiency & Training](#-efficiency--training) (74)
+  - [Interpretability and analysis](#interpretability-and-analysis) (2)
+- [⚙️ Efficiency & Training](#-efficiency--training) (75)
   - [Training stability](#training-stability) (31)
-  - [Inference efficiency](#inference-efficiency) (43)
+  - [Inference efficiency](#inference-efficiency) (44)
 - [🧪 Surveys and Reading Lists](#-surveys-and-reading-lists) (2)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
@@ -95,7 +95,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="dynamic-depth-and-halting"></a>
 
 <details>
-<summary><b>Dynamic depth and halting (11)</b></summary>
+<summary><b>Dynamic depth and halting (12)</b></summary>
+
+- **[lianglongwu01/zero-fixpoint-banach](https://github.com/lianglongwu01/zero-fixpoint-banach)**  
+  lianglongwu01 · *GitHub* · 2026-12-31 · `💻 code / results`  
+  [[Code](https://github.com/lianglongwu01/zero-fixpoint-banach)] ![GitHub stars](https://img.shields.io/github/stars/lianglongwu01/zero-fixpoint-banach?style=social)  
+  Router-free dynamic computation depth for Looped Transformers using spectral contraction, bias=False and row-stochastic attention, with stopping on arrival and convergence. On 64-node pointer chasing over 3 seeds, it reports 100.0% accuracy at 2x+ the training depth and 2.55x fewer steps on easy queries, against a fixed-14-step baseline.
 
 - **[Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524)**  
   Jeongwhan Choi, Jonghyeok Shin, Jongwoo Kim, Woosung Kang, et al. · *ICLR 2027* · 2026-12-28 · `📄 peer-reviewed`  
@@ -536,12 +541,17 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="interpretability-and-analysis"></a>
 
 <details>
-<summary><b>Interpretability and analysis (1)</b></summary>
+<summary><b>Interpretability and analysis (2)</b></summary>
 
 - **[tawheedrony/loop_hidden_geom](https://github.com/tawheedrony/loop_hidden_geom)**  
   tawheedrony · *GitHub* · 2026-12-29 · `💻 code / results`  
   [[Code](https://github.com/tawheedrony/loop_hidden_geom)] ![GitHub stars](https://img.shields.io/github/stars/tawheedrony/loop_hidden_geom?style=social)  
   Tracks last-token hidden-state geometry through every layer application of six looped models and two non-looped models. Reports that only Huginn settles to a fixed state, and that deleting the top direction at pass boundaries in Nanbeige and Dory changes loss by less than 0.01 nats. Measured on next-token loss.
+
+- **[yongkyunlee/code-pointer-looped-transformers](https://github.com/yongkyunlee/code-pointer-looped-transformers)**  
+  yongkyunlee · *GitHub* · 2026-12-07 · `💻 code / results`  
+  [[Code](https://github.com/yongkyunlee/code-pointer-looped-transformers)] ![GitHub stars](https://img.shields.io/github/stars/yongkyunlee/code-pointer-looped-transformers?style=social)  
+  Code and results behind the Code Pointer post on loop Transformers. Experiment folders cover shared-layer weight values, retrieval and tool-call tasks, depth sweeps past trained depth for Ouro, Huginn and a regular Qwen, state-stability tests, rule tracing beyond training length, and looped mixture-of-experts routing.
 
 </details>
 
@@ -714,7 +724,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="inference-efficiency"></a>
 
 <details>
-<summary><b>Inference efficiency (43)</b></summary>
+<summary><b>Inference efficiency (44)</b></summary>
+
+- **[Foresighter: Thinking Beyond the Next Token](https://arxiv.org/abs/2612.47510)**  
+  Zihan Shao, Siyu Chen, Xuyuan Xiong, Jianliang He, et al. · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.47510)]  
+  Foresighter forms a soft draft of the next token. A second pass through the same backbone conditions on the draft and predicts what follows. The pass reuses the prefix KV and discards its temporary KV. With full-parameter SFT of Qwen3.5-2B, mean accuracy on 22 tasks rises 0.97 points over standard SFT and 1.48 points over looping with shared KV.
 
 - **[LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.45988)**  
   Xuanqi Zhang, Yushu Li, Jiaqi Liu, Xiaoxiao Li · *Preprint* · 2026-12-29 · `📝 preprint`  
