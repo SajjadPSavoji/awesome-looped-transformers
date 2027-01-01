@@ -2874,5 +2874,99 @@
     "repo": "sunshy-1/LoopedSpec-Bench",
     "summary": "'The Generalist Edge': compares four general-purpose and five loop-aware speculative decoding methods across model families, math and code tasks, and serving loads. In each setting tested, the fastest method is a trained parallel drafter designed for conventional transformers.",
     "added": "2026-12-31"
+  },
+  {
+    "id": "scaffolding-compression-grpo-variable-loop",
+    "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "authors": "Shivesh Rane",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.51096"
+    },
+    "summary": "Controlled GRPO on a 26.4B MoE variable-loop model with 12 looped core layers, using d-hop pointer chasing. Squeezed L=3 uses 30-37% fewer tokens than squeezed L=1 (93.9 vs 148.5 at d=12). Per-loop linear probes find no latent multi-hop composition; the extra loops compress scaffolding.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "passflow-serving-looped-lms",
+    "title": "PassFlow: Serving Looped LMs One Pass at a Time",
+    "authors": "Ruiyang Ding, Zhicheng Xu, Xianlong Lv, Yuze Sun",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "inference",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49994"
+    },
+    "summary": "Distributed serving system that partitions the unrolled looped model by layer invocation and schedules one recurrent pass at a time. For four-pass Dory with a 256K prompt on eight H20 GPUs, it decodes 2.07x as fast as elastic sequence parallelism, with 18.2% longer time to first token.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "beyond-training-depth-small-looped-transformers",
+    "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
+    "authors": "Luyuan Li",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "reasoning",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49438"
+    },
+    "summary": "Studies weight-tied looped Transformers on Sudoku, spanning-tree mazes and 3-SAT, separating fixed-round accuracy, post-solve retention and verifier-halted solve rates. At width 96, a gated model exceeded an anchored baseline by 7.8-39.8 percentage points at round 64. Selecting on validation accuracy narrowed the gap.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "rltforencoder",
+    "title": "lmartinezai/rltforencoder",
+    "authors": "lmartinezai",
+    "date": "2026-11-25",
+    "venue": "GitHub",
+    "category": "dynamic-depth",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/lmartinezai/rltforencoder",
+      "paper": "https://loganmartinez.dev/papers/gated-state-merge-looped-encoders"
+    },
+    "repo": "lmartinezai/rltforencoder",
+    "summary": "Adapts the Recurrent Looped Transformer gated merge from the token axis to the depth axis for bidirectional encoders. Uses ModernBERT-large layers (prelude, core applied R times, coda), distilled from ModernBERT-large. Includes a paper, a halting evaluation, run records and reproduction scripts for 18 trained models.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "coil-cpu-looped-transformer",
+    "title": "spear34000/coil",
+    "authors": "spear34000",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "inference",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/spear34000/coil"
+    },
+    "repo": "spear34000/coil",
+    "summary": "CPU-first looped transformer with a shared core block and per-token early exit. Re-implements RRT, Ouro, MoR and Huginn in one codebase (2 seeds, WikiText-103 bytes). Coil+ averages 1.944 bpc. Early exit cut average loops from 6 to 3 with 1.75x faster CPU decode and no quality loss.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "spinor-loop-transformer",
+    "title": "From Non-Local Open Spinor Dynamics to the Looped Transformer",
+    "authors": "Gemini Neon, Korobochka",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/evaccorp/spinor_loop_transformer"
+    },
+    "repo": "evaccorp/spinor_loop_transformer",
+    "summary": "Derives a Loop Spinor Transformer from open spinor dynamics. On a 9.8M weight-tied benchmark at 4K context, it reports 1.8805 bpc at R=3 vs 1.8997 for a RoPE+SwiGLU+RMSNorm baseline, and 1.8340 vs 2.0439 at 64K zero-shot. The authors call it a conceptual LLM-generated draft.",
+    "added": "2027-01-01"
   }
 ]
