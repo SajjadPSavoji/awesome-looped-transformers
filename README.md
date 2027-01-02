@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-189-blue)
+![Entries](https://img.shields.io/badge/entries-190-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 - **2027-01-01** · [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer](https://arxiv.org/abs/2612.51096) (Latent reasoning)
 - **2027-01-01** · [PassFlow: Serving Looped LMs One Pass at a Time](https://arxiv.org/abs/2612.49994) (Inference efficiency)
+- **2027-01-01** · [davidghatley/llg-lab](https://github.com/davidghatley/llg-lab) (Training stability)
 - **2027-01-01** · [Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift](https://arxiv.org/abs/2612.49438) (Latent reasoning)
 - **2027-01-01** · [spear34000/coil](https://github.com/spear34000/coil) (Inference efficiency)
 - **2027-01-01** · [From Non-Local Open Spinor Dynamics to the Looped Transformer](https://github.com/evaccorp/spinor_loop_transformer) (Training stability)
@@ -27,7 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-31** · [sunshy-1/LoopedSpec-Bench](https://github.com/sunshy-1/LoopedSpec-Bench) (Inference efficiency)
 - **2026-12-31** · [demartinogiuseppe/loopwise](https://github.com/demartinogiuseppe/loopwise) (Training stability)
 - **2026-12-31** · [Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students](https://arxiv.org/abs/2612.26865) (Inference efficiency)
-- **2026-12-31** · [LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models](https://arxiv.org/abs/2612.26350) (Inference efficiency)
 
 ## Contents
 
@@ -46,8 +46,8 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [Expressivity results](#expressivity-results) (10)
   - [Latent reasoning](#latent-reasoning) (28)
   - [Interpretability and analysis](#interpretability-and-analysis) (3)
-- [⚙️ Efficiency & Training](#-efficiency--training) (90)
-  - [Training stability](#training-stability) (37)
+- [⚙️ Efficiency & Training](#-efficiency--training) (91)
+  - [Training stability](#training-stability) (38)
   - [Inference efficiency](#inference-efficiency) (53)
 - [🧪 Surveys and Reading Lists](#-surveys-and-reading-lists) (3)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
@@ -610,7 +610,12 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="training-stability"></a>
 
 <details>
-<summary><b>Training stability (37)</b></summary>
+<summary><b>Training stability (38)</b></summary>
+
+- **[davidghatley/llg-lab](https://github.com/davidghatley/llg-lab)**  
+  davidghatley · *GitHub* · 2026-12-31 · `💻 code / results`  
+  [[Code](https://github.com/davidghatley/llg-lab)] ![GitHub stars](https://img.shields.io/github/stars/davidghatley/llg-lab?style=social)  
+  Independent replication, ablation and Triton kernel-fusion study of MarsMV4 and Spinor Loop Transformer on one RTX 3060. Runs unconfounded controls at ~3.65M parameters (1 Prelude, 3 tied Core, 1 Coda) on character-level TinyStories. Val BPC at R=3 is 1.2057 for E0_adamw and 1.1611 for E0_mp2s_huginn_damped.
 
 - **[RevMomLoop: Exact O(1)-Activation-Memory Full-Depth Backpropagation for Looped Transformers via Unit-Gain Momentum Reversibility](https://github.com/invram-labs/revmom-loop)**  
   InVRAM Labs · *GitHub* · 2026-12-30 · `💻 code / results`  

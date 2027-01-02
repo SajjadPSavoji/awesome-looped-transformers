@@ -2968,5 +2968,21 @@
     "repo": "evaccorp/spinor_loop_transformer",
     "summary": "Derives a Loop Spinor Transformer from open spinor dynamics. On a 9.8M weight-tied benchmark at 4K context, it reports 1.8805 bpc at R=3 vs 1.8997 for a RoPE+SwiGLU+RMSNorm baseline, and 1.8340 vs 2.0439 at 64K zero-shot. The authors call it a conceptual LLM-generated draft.",
     "added": "2027-01-01"
+  },
+  {
+    "id": "llg-lab",
+    "title": "davidghatley/llg-lab",
+    "authors": "davidghatley",
+    "date": "2026-12-31",
+    "venue": "GitHub",
+    "category": "training",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/davidghatley/llg-lab"
+    },
+    "repo": "davidghatley/llg-lab",
+    "summary": "Independent replication, ablation and Triton kernel-fusion study of MarsMV4 and Spinor Loop Transformer on one RTX 3060. Runs unconfounded controls at ~3.65M parameters (1 Prelude, 3 tied Core, 1 Coda) on character-level TinyStories. Val BPC at R=3 is 1.2057 for E0_adamw and 1.1611 for E0_mp2s_huginn_damped.",
+    "added": "2027-01-01"
   }
 ]
