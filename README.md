@@ -5,7 +5,7 @@
 **Looped transformers reuse shared layers across multiple iterations to gain depth and expressivity without adding parameters.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-looped-transformers?color=green)](https://github.com/SajjadPSavoji/awesome-looped-transformers/commits/main)
-![Entries](https://img.shields.io/badge/entries-190-blue)
+![Entries](https://img.shields.io/badge/entries-191-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 
 ## 🔥 Recently Added
 
+- **2027-01-02** · [Lkumar209/looped-vs-coconut-depo](https://github.com/Lkumar209/looped-vs-coconut-depo) (Latent reasoning)
 - **2027-01-01** · [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer](https://arxiv.org/abs/2612.51096) (Latent reasoning)
 - **2027-01-01** · [PassFlow: Serving Looped LMs One Pass at a Time](https://arxiv.org/abs/2612.49994) (Inference efficiency)
 - **2027-01-01** · [davidghatley/llg-lab](https://github.com/davidghatley/llg-lab) (Training stability)
@@ -27,7 +28,6 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 - **2026-12-31** · [linyewei526/RelayLoop](https://github.com/linyewei526/RelayLoop) (Inference efficiency)
 - **2026-12-31** · [sunshy-1/LoopedSpec-Bench](https://github.com/sunshy-1/LoopedSpec-Bench) (Inference efficiency)
 - **2026-12-31** · [demartinogiuseppe/loopwise](https://github.com/demartinogiuseppe/loopwise) (Training stability)
-- **2026-12-31** · [Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students](https://arxiv.org/abs/2612.26865) (Inference efficiency)
 
 ## Contents
 
@@ -42,9 +42,9 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   - [Games and planning](#games-and-planning) (4)
   - [Molecules and science](#molecules-and-science) (1)
   - [Forecasting and time series](#forecasting-and-time-series) (1)
-- [📐 Theory & Reasoning](#-theory--reasoning) (41)
+- [📐 Theory & Reasoning](#-theory--reasoning) (42)
   - [Expressivity results](#expressivity-results) (10)
-  - [Latent reasoning](#latent-reasoning) (28)
+  - [Latent reasoning](#latent-reasoning) (29)
   - [Interpretability and analysis](#interpretability-and-analysis) (3)
 - [⚙️ Efficiency & Training](#-efficiency--training) (91)
   - [Training stability](#training-stability) (38)
@@ -437,7 +437,7 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
 <a id="latent-reasoning"></a>
 
 <details>
-<summary><b>Latent reasoning (28)</b></summary>
+<summary><b>Latent reasoning (29)</b></summary>
 
 - **[Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer](https://arxiv.org/abs/2612.51096)**  
   Shivesh Rane · *Preprint* · 2026-12-31 · `📝 preprint`  
@@ -463,6 +463,11 @@ Looped transformers reuse shared layers across multiple iterations to gain depth
   Xiaoyang Chen, Zefeng He, Xinyu Zhang, Yunkai Chai, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.45939)]  
   Compares weight-tied pretrained looped LLMs with untied counterparts across six open-weight models under an identical long-CoT SFT setup. With per-token computation matched, untied models beat shared ones in accuracy on all pairs and give shorter responses. Concludes gains and CoT shortening come from compute scaling, not parameter reuse.
+
+- **[Lkumar209/looped-vs-coconut-depo](https://github.com/Lkumar209/looped-vs-coconut-depo)**  
+  Lkumar209 · *GitHub* · 2026-12-28 · `💻 code / results`  
+  [[Code](https://github.com/Lkumar209/looped-vs-coconut-depo)] ![GitHub stars](https://img.shields.io/github/stars/Lkumar209/looped-vs-coconut-depo?style=social)  
+  CPU pilot comparing a looped transformer with a Coconut-style latent-reasoning model on a synthetic graph-walking task (width 64, about 203,000 parameters, 6,000 steps, 8-node graphs). Trained with 3 loops, 4-hop accuracy averaged 86% over five seeds, and 70%, 66% and 63% with 4, 5 and 6 loops. Includes linear probes and state-swap tests.
 
 - **[The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807)**  
   Jiaheng Chen · *Preprint* · 2026-12-27 · `📝 preprint`  

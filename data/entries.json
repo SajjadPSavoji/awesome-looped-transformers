@@ -2984,5 +2984,21 @@
     "repo": "davidghatley/llg-lab",
     "summary": "Independent replication, ablation and Triton kernel-fusion study of MarsMV4 and Spinor Loop Transformer on one RTX 3060. Runs unconfounded controls at ~3.65M parameters (1 Prelude, 3 tied Core, 1 Coda) on character-level TinyStories. Val BPC at R=3 is 1.2057 for E0_adamw and 1.1611 for E0_mp2s_huginn_damped.",
     "added": "2027-01-01"
+  },
+  {
+    "id": "looped-vs-coconut-depo",
+    "title": "Lkumar209/looped-vs-coconut-depo",
+    "authors": "Lkumar209",
+    "date": "2026-12-28",
+    "venue": "GitHub",
+    "category": "reasoning",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Lkumar209/looped-vs-coconut-depo"
+    },
+    "repo": "Lkumar209/looped-vs-coconut-depo",
+    "summary": "CPU pilot comparing a looped transformer with a Coconut-style latent-reasoning model on a synthetic graph-walking task (width 64, about 203,000 parameters, 6,000 steps, 8-node graphs). Trained with 3 loops, 4-hop accuracy averaged 86% over five seeds, and 70%, 66% and 63% with 4, 5 and 6 loops. Includes linear probes and state-swap tests.",
+    "added": "2027-01-02"
   }
 ]
